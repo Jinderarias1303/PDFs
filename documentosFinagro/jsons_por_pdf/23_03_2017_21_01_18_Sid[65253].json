@@ -1,0 +1,1557 @@
+{
+  "file_name": "23_03_2017_21_01_18_Sid[65253].pdf",
+  "tables": [
+    {
+      "page": 1,
+      "table_index_on_page": 1,
+      "title_candidate": "1",
+      "header_row_detected": [
+        "1",
+        "Intermediario Financiero",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "Oficina",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "Departamento",
+        "columna_12",
+        "columna_13",
+        "Municipio",
+        "columna_15"
+      ],
+      "data": [
+        {
+          "1": "BANCOLOMBIA CENTRAL DE ABASTOS SANTANDER BUCARAMANGA\nDirección de la oficina Teléfono Fax\nCENTRAL DE ABASTOS DE BUCARAMANGA LOCALES 103 -104 - 105 097 -6761770 097 -6761863\nNombre o Razón Social del beneficiario del crédito Identificación\nALBERTO SANCHEZ BUENO\nTipo Número\nDirección del Beneficiario Teléfono Municipio Departamento C.C. X 5.724.283 RIONEGRO\nCalle 13 No. 7.22 3192686096 RIONEGRO SANTANDER NIT.\nTipo de Beneficiario Pequeño Mediano x Grande C.E.\nMonto total activos según balance pesos ($)\nMujer Rural de Bajos Ingresos\nFecha del balance: Día 30 Mes 9 Año 2016 $ 318.350.000\nNombre y/o dirección del predio Extensión Total del predio de la inversión\nSAMARIA MI No. 300-48245 Has 88 Mts2 1000\nDepartamento Municipio Vereda\nSANTANDER RIONEGRO PALMAS HOY HONDA\nX\nTENENCIA Propia Arriendo Beneficiario Incora Otra Cual DOCUMENTO COMPRA VENTA\n2 FORMA DETALLADA DE LLEGAR AL SITIO DE LA INVERSIÓN Y/O DIRECCIÓN",
+          "Intermediario Financiero": "BANCOLOMBIA",
+          "Oficina": "CENTRAL DE ABASTOS",
+          "Departamento": "SANTANDER",
+          "Municipio": "BUCARAMANGA"
+        },
+        {
+          "Intermediario Financiero": "Dirección de la oficina",
+          "Departamento": "Teléfono",
+          "Municipio": "Fax"
+        },
+        {
+          "Intermediario Financiero": "CENTRAL DE ABASTOS DE BUCARAMANGA LOCALES 103 -104 - 105",
+          "Departamento": "097 -6761770",
+          "Municipio": "097 -6761863"
+        },
+        {
+          "Intermediario Financiero": "Nombre o Razón Social del beneficiario del crédito",
+          "Departamento": "Identificación"
+        },
+        {
+          "Intermediario Financiero": "ALBERTO SANCHEZ BUENO",
+          "Departamento": "Tipo",
+          "columna_13": "Número"
+        },
+        {
+          "Intermediario Financiero": "Dirección del Beneficiario",
+          "columna_8": "Teléfono",
+          "columna_9": "Municipio",
+          "columna_10": "Departamento",
+          "Departamento": "C.C.",
+          "columna_12": "X",
+          "columna_13": "5.724.283 RIONEGRO"
+        },
+        {
+          "Intermediario Financiero": "Calle 13 No. 7.22",
+          "columna_8": "3192686096",
+          "columna_9": "RIONEGRO",
+          "columna_10": "SANTANDER",
+          "Departamento": "NIT."
+        },
+        {
+          "Intermediario Financiero": "Tipo de Beneficiario",
+          "columna_5": "Pequeño",
+          "Oficina": "Mediano",
+          "columna_8": "x",
+          "columna_9": "Grande",
+          "Departamento": "C.E."
+        },
+        {
+          "columna_5": "Mujer Rural de Bajos Ingresos",
+          "Departamento": "Monto total activos según balance pesos ($)"
+        },
+        {
+          "Intermediario Financiero": "Fecha del balance:",
+          "columna_5": "Día",
+          "columna_6": "30",
+          "Oficina": "Mes",
+          "columna_8": "9",
+          "columna_9": "Año",
+          "columna_10": "2016",
+          "Departamento": "$ 318.350.000"
+        },
+        {
+          "Intermediario Financiero": "Nombre y/o dirección del predio",
+          "Departamento": "Extensión Total del predio de la inversión"
+        },
+        {
+          "Intermediario Financiero": "SAMARIA MI No. 300-48245",
+          "Departamento": "Has",
+          "columna_12": "88",
+          "Municipio": "Mts2",
+          "columna_15": "1000"
+        },
+        {
+          "Intermediario Financiero": "Departamento",
+          "columna_8": "Municipio",
+          "Departamento": "Vereda"
+        },
+        {
+          "Intermediario Financiero": "SANTANDER",
+          "columna_8": "RIONEGRO",
+          "Departamento": "PALMAS HOY HONDA"
+        },
+        {
+          "1": "2"
+        },
+        {
+          "Intermediario Financiero": "Partiendo de Bucaramanga por la vía al mar hasta Rionegro 20 km vía pavimentada, continua por la vía destapada a la vereda llano de\nPalma, se toma desvió a la vereda la Honda en recorrido de 13 km al predio."
+        },
+        {
+          "1": "3",
+          "Intermediario Financiero": "JUSTIFICACIÓN TÉCNICA Y DESCRIPCIÓN DE LAS INVERSIONES OBJETO DEL PROYECTO A FINANCIAR"
+        },
+        {
+          "Intermediario Financiero": "ElusuariocuentaelpredioSAMARIAconáreade88,1has;ubicadosenelmunicipiodeRionegro, aunaaltura promedio950msnm,\ntemperatura26ºC,régimendelluviasbimodalconprecipitación2000mm;topografía quebrada; enlasquesetiene40hasenpastos\nbracharia dividido en 10 potreros con cerca eléctrica y alampua a las que les está haciendo mantenimiento y adecuando, 1,5 has\nsembradasenmaracuyáedad4meses,10hectáreaspreparadasparalasiembrade10hasdecacaohibrido(CCN-51; ISS-60;TCH-\n565), siembraqueseharáa3x3masociadoconplátanocomosombríotemporal;condisponibilidaddeaguaparaestablecerriegopor\ngoteo;cuentaconasistenciatécnicadeFEDECACAORionegro; paraloquesolicitafinanciaciónporlalíneaFINAGRO;paralasiembra\ny el sostenimiento del periodo improductivo e instalación del sistema de riego a 10 has; el predio cuenta con casa de habitación\nconstruidaenconcretoladrillo,conserviciospúblicosdeluzeléctricayacueducto;galpónparapollosde3x9m,10lagosquetieneun\nespejodeaguade1500m2,dondesetienesembrado8000alevinosdemojarrarojas, víasdeaccesoenbuenestado;confuenteshídrica\ncomolaquebrada LaHonda,CañolosGuequesy10nacimiento nacimientosdeagua,enlarestanteáreaqueestáenrastrojoaltoy\nBosque;Elusuariocuentaconampliaexperienciaenelmanejoy desarrollode cultivosdetardíorendimiento, asímismohacepartedel\nprogramadeasistenciatécnicadeFEDECACAO;elusuariotieneotrosingresosprovenientesdecomerciodeganadovacunoeinsumos\nagropecuarios y produccion agricolas en otros predios; soportados ante el banco; el proyecto es viable técnica, financiera y\nambientalmente."
+        },
+        {
+          "Intermediario Financiero": "PASIVO CON EL SECTOR FINANCIERO (MILES)$42.539 FFECHA DE CORTE 30 SEPTIEMBRE DE 2016"
+        },
+        {
+          "1": "4",
+          "Intermediario Financiero": "MODALIDAD PAGO CAPITAL",
+          "Oficina": "ANUAL VENCIDO",
+          "columna_10": "MODALIDAD PAGO INTERESES",
+          "Municipio": "SEMESTRAL VENCIDO"
+        },
+        {
+          "1": "5",
+          "Intermediario Financiero": "ACTIVIDADES A FINANCIAR - CAPITAL DE TRABAJO Y/O INVERSIÓN (miles de $)"
+        },
+        {
+          "1": "Cód. Cód. Unidades Valor Valor Plazo Periodo Puntos\nDescripción del rubro a financiar o hectáreas total total total en gracia adicionales\nlínea rubro a financiar proyecto del crédito meses en meses a la DTF(E.A)\n30 151050 Cacao 10,0 127.920 100.000 72 12\n33 547050 Equipos y sistemas de riego 10,0 100.920 80.000 72 12\n33 547400 Obras civiles para riego 1,0 25.000 20.000 72 12\n253.840 200.000\nTOTAL 60\nCRONOGRAMA DE LA INVERSIÓN (Día/Mes/Año) Fecha Inicial 23-mar-17 Fecha Final 23-jun-17\n6 ACTIVIDAD ECONÓMICA PRODUCTIVA CACAO CÓDIGO 1 5 1 0 5 0\n7 SOLICITA GARANTÍA FAG SI NO COBERTURA %",
+          "Intermediario Financiero": "Cód.\nlínea",
+          "columna_3": "Cód.\nrubro",
+          "columna_4": "Descripción del rubro a financiar",
+          "columna_8": "Unidades\no hectáreas\na financiar",
+          "columna_9": "Valor\ntotal\nproyecto",
+          "columna_10": "Valor\ntotal\ndel crédito",
+          "Departamento": "Plazo\ntotal en\nmeses",
+          "columna_13": "Periodo\ngracia\nen meses",
+          "columna_15": "Puntos\nadicionales\na la DTF(E.A)"
+        },
+        {
+          "Intermediario Financiero": "30",
+          "columna_3": "151050",
+          "columna_4": "Cacao",
+          "columna_8": "10,0",
+          "columna_9": "127.920",
+          "columna_10": "100.000",
+          "Departamento": "72",
+          "columna_13": "12"
+        },
+        {
+          "Intermediario Financiero": "33",
+          "columna_3": "547050",
+          "columna_4": "Equipos y sistemas de riego",
+          "columna_8": "10,0",
+          "columna_9": "100.920",
+          "columna_10": "80.000",
+          "Departamento": "72",
+          "columna_13": "12"
+        },
+        {
+          "Intermediario Financiero": "33",
+          "columna_3": "547400",
+          "columna_4": "Obras civiles para riego",
+          "columna_8": "1,0",
+          "columna_9": "25.000",
+          "columna_10": "20.000",
+          "Departamento": "72",
+          "columna_13": "12"
+        },
+        {
+          "Intermediario Financiero": "TOTAL",
+          "columna_9": "253.840",
+          "columna_10": "200.000",
+          "Departamento": "60"
+        },
+        {
+          "columna_10": "23-mar-17"
+        },
+        {
+          "1": "“Autorizo a Bancolombia para compartircon losasesores externosespecializados entemas agropecuariosy conFinagro, todami informacióny\ndocumentaciónrelativaalestudioyotorgamientodelcrédito,conelfinquepuedanadelantarlasverificaciones,revisionesycontrolesqueconsideren\npertinentes cumpliendo así, con los requisitos y condiciones que exige Finagro para otorgar créditos, beneficios e incentivos”"
+        },
+        {
+          "1": "8"
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "table_index_on_page": 3,
+      "title_candidate": "1",
+      "header_row_detected": [
+        "1",
+        "5",
+        "1",
+        "0",
+        "5",
+        "0"
+      ],
+      "data": []
+    },
+    {
+      "page": 2,
+      "table_index_on_page": 1,
+      "title_candidate": "I. DISPONIBILIDAD ACTUAL Y PROYECCIÓN TÉCNICA\nA. INFORMACIÓN AGRÍCOLA Y FORESTAL",
+      "header_row_detected": [
+        "ACTUAL",
+        "NUEVO",
+        "FECHA",
+        "PRODUCCION (Periodos anuales)",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10"
+      ],
+      "data": [
+        {
+          "ACTUAL": "HAS",
+          "NUEVO": "2*",
+          "FECHA": "SIEMBRA",
+          "PRODUCCION (Periodos anuales)": "1",
+          "columna_5": "2",
+          "columna_6": "3",
+          "columna_7": "4",
+          "columna_8": "5"
+        },
+        {
+          "ACTUAL": "0,00",
+          "NUEVO": "10,0",
+          "FECHA": "2017",
+          "PRODUCCION (Periodos anuales)": "0,0",
+          "columna_5": "0,0",
+          "columna_6": "8,0",
+          "columna_7": "15,0",
+          "columna_8": "15,0"
+        },
+        {
+          "NUEVO": "3.000,0",
+          "PRODUCCION (Periodos anuales)": "0,0",
+          "columna_5": "120,0",
+          "columna_6": "100,0",
+          "columna_7": "20,0",
+          "columna_8": "0,0"
+        },
+        {
+          "FECHA": "ACTUAL",
+          "PRODUCCION (Periodos anuales)": "PRODUCCION (periodos anuales)"
+        },
+        {
+          "PRODUCCION (Periodos anuales)": "1",
+          "columna_5": "2",
+          "columna_6": "3",
+          "columna_7": "4",
+          "columna_8": "5"
+        },
+        {
+          "FECHA": "8000",
+          "PRODUCCION (Periodos anuales)": "16000",
+          "columna_5": "16000",
+          "columna_6": "16000",
+          "columna_7": "16000",
+          "columna_8": "16000"
+        },
+        {
+          "FECHA": "10%",
+          "PRODUCCION (Periodos anuales)": "10%",
+          "columna_5": "10%",
+          "columna_6": "10%",
+          "columna_7": "10%",
+          "columna_8": "10%"
+        },
+        {
+          "FECHA": "800",
+          "PRODUCCION (Periodos anuales)": "1.600",
+          "columna_5": "1.600",
+          "columna_6": "1.600",
+          "columna_7": "1.600",
+          "columna_8": "1.600"
+        },
+        {
+          "FECHA": "1500",
+          "PRODUCCION (Periodos anuales)": "1500",
+          "columna_5": "1500",
+          "columna_6": "1500",
+          "columna_7": "1500",
+          "columna_8": "1500"
+        },
+        {
+          "FECHA": "5",
+          "PRODUCCION (Periodos anuales)": "5",
+          "columna_5": "5",
+          "columna_6": "5",
+          "columna_7": "5",
+          "columna_8": "5"
+        },
+        {
+          "FECHA": "5400",
+          "PRODUCCION (Periodos anuales)": "10800",
+          "columna_5": "10800",
+          "columna_6": "10800",
+          "columna_7": "10800",
+          "columna_8": "10800"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 1,
+      "title_candidate": "A",
+      "header_row_detected": [
+        "A",
+        "COSTOS DE PRODUCCIÓN",
+        "columna_3",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "data": [
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS DIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "a. Agrícola y Forestal"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos: Semilla, fertilizantes, etc",
+          "1": "51.260",
+          "2": "11.560",
+          "3": "19.460",
+          "4": "12.910",
+          "5": "12.910",
+          "6": "12.910"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mecanización (Labores culturales para preparar el\nterreno)"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de obra",
+          "1": "41.700",
+          "2": "17.400",
+          "3": "15.900",
+          "4": "14.400",
+          "5": "14.400",
+          "6": "14.400"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Recolección y Cosecha",
+          "1": "0",
+          "2": "6.000",
+          "3": "6.300",
+          "4": "12.000",
+          "5": "12.000",
+          "6": "12.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros (riego, entre otros)"
+        },
+        {
+          "A": "SUB TOTAL a",
+          "1": "92.960",
+          "2": "34.960",
+          "3": "41.660",
+          "4": "39.310",
+          "5": "39.310",
+          "6": "39.310"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "b. Pecuario y Pesquero"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos y suplementos",
+          "1": "16.287",
+          "2": "16.287",
+          "3": "16.287",
+          "4": "16.287",
+          "5": "16.287",
+          "6": "16.287"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de Obra",
+          "1": "1.795",
+          "2": "1.795",
+          "3": "1.795",
+          "4": "1.795",
+          "5": "1.795",
+          "6": "1.795"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mantenimiento de praderas"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "A": "SUB TOTAL b",
+          "1": "18.081",
+          "2": "18.081",
+          "3": "18.081",
+          "4": "18.081",
+          "5": "18.081",
+          "6": "18.081"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "c. Comercializacion y servicios de apoyo"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Compra de materia prima y/o inventario"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de obra"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Transporte"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "A": "SUB TOTAL c",
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "0",
+          "6": "0"
+        },
+        {
+          "A": "TOTAL COSTOS DIRECTOS (a+b+c)",
+          "1": "111.041",
+          "2": "53.041",
+          "3": "59.741",
+          "4": "57.391",
+          "5": "57.391",
+          "6": "57.391"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS INDIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Arrendamiento"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Administración"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "A": "TOTAL COSTOS INDIRECTOS",
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "0",
+          "6": "0"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTO DE PRODUCCIÓN (Directos+Indirectos)",
+          "1": "111.041",
+          "2": "53.041",
+          "3": "59.741",
+          "4": "57.391",
+          "5": "57.391",
+          "6": "57.391"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 2,
+      "title_candidate": "B.",
+      "header_row_detected": [
+        "B.",
+        "PLAN DE AMORTIZACION",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "columna_9"
+      ],
+      "data": [
+        {
+          "PLAN DE AMORTIZACION": "FECHA PAGO",
+          "1": "2018",
+          "2": "2019",
+          "3": "2020",
+          "4": "2021",
+          "5": "2022",
+          "6": "2023"
+        },
+        {
+          "PLAN DE AMORTIZACION": "VLR DESEMBOLSO",
+          "1": "200.000"
+        },
+        {
+          "PLAN DE AMORTIZACION": "SALDO INICIAL",
+          "1": "200.000",
+          "2": "200.000",
+          "3": "160.000",
+          "4": "120.000",
+          "5": "80.000",
+          "6": "40.000"
+        },
+        {
+          "PLAN DE AMORTIZACION": "AMORTIZACION A CAPITAL",
+          "1": "0",
+          "2": "40.000",
+          "3": "40.000",
+          "4": "40.000",
+          "5": "40.000",
+          "6": "40.000"
+        },
+        {
+          "PLAN DE AMORTIZACION": "PAGO DE INTERESES",
+          "1": "33.857",
+          "2": "32.164",
+          "3": "25.393",
+          "4": "18.621",
+          "5": "11.850",
+          "6": "5.079"
+        },
+        {
+          "PLAN DE AMORTIZACION": "SALDO FINAL",
+          "1": "200.000",
+          "2": "160.000",
+          "3": "120.000",
+          "4": "80.000",
+          "5": "40.000",
+          "6": "0"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 2,
+      "title_candidate": "B",
+      "header_row_detected": [
+        "B",
+        "ESTADO DE INGRESOS Y EGRESOS",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "PERIODOS",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "columna_11",
+        "columna_12",
+        "columna_13"
+      ],
+      "data": [
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "INGRESOS",
+          "PERIODOS": "1",
+          "columna_8": "2",
+          "columna_9": "3",
+          "columna_10": "4",
+          "columna_11": "4",
+          "columna_12": "6"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Ingresos generados por actividades\nagropecuarias/agroindustriales",
+          "PERIODOS": "48.600",
+          "columna_8": "108.600",
+          "columna_9": "138.600",
+          "columna_10": "133.600",
+          "columna_11": "123.600",
+          "columna_12": "123.600"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Valor del presente crédito",
+          "PERIODOS": "200.000"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Aportes con recursos propios al proyecto",
+          "PERIODOS": "28.000",
+          "columna_8": "25.840"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Otros ingresos"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "TOTAL INGRESOS",
+          "PERIODOS": "276.600",
+          "columna_8": "134.440",
+          "columna_9": "138.600",
+          "columna_10": "133.600",
+          "columna_11": "123.600",
+          "columna_12": "123.600"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "EGRESOS"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Valor de la inversión + costos de producción",
+          "PERIODOS": "236.961",
+          "columna_8": "53.041",
+          "columna_9": "59.741",
+          "columna_10": "57.391",
+          "columna_11": "57.391",
+          "columna_12": "57.391"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Amortización a capital del presente crédito",
+          "PERIODOS": "0",
+          "columna_8": "40.000",
+          "columna_9": "40.000",
+          "columna_10": "40.000",
+          "columna_11": "40.000",
+          "columna_12": "40.000"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Pago de Intereses del presente crédito",
+          "PERIODOS": "33.857",
+          "columna_8": "32.164",
+          "columna_9": "25.393",
+          "columna_10": "18.621",
+          "columna_11": "11.850",
+          "columna_12": "5.079"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Otros egresos incluidos otros créditos (intereses y\ncapital)"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "TOTAL EGRESOS",
+          "PERIODOS": "270.818",
+          "columna_8": "125.206",
+          "columna_9": "125.134",
+          "columna_10": "116.013",
+          "columna_11": "109.241",
+          "columna_12": "102.470"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "EXCEDENTE (DEFICIT)",
+          "PERIODOS": "5.782",
+          "columna_8": "9.234",
+          "columna_9": "13.466",
+          "columna_10": "17.587",
+          "columna_11": "14.359",
+          "columna_12": "21.130"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "table_index_on_page": 1,
+      "title_candidate": "actividad",
+      "header_row_detected": [
+        "actividad",
+        "Valor"
+      ],
+      "data": [
+        {
+          "actividad": "COSTO INSTALACION DEL SISTEMA DE RIEGO POR GOTEO 10 HAS",
+          "Valor": "100.920.000"
+        },
+        {
+          "actividad": "OBRAS DE CAPTACION, ADUCCION, DESARENADOR y CONDUCCION",
+          "Valor": "20.000.000"
+        },
+        {
+          "actividad": "TOTAL",
+          "Valor": "120.920.000"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "table_index_on_page": 1,
+      "title_candidate": "PRESUPUESTO SISTEMA DE RIEGO POR GOTEO ALBERTO SANCHEZ BUENO SAMARIA MI No. 300-48245",
+      "header_row_detected": [
+        "23 de septiembre marzo de 2017",
+        "Extensión: 1,0 hectárea",
+        "columna_3",
+        "columna_4",
+        "columna_5"
+      ],
+      "data": [
+        {
+          "23 de septiembre marzo de 2017": "ITEM",
+          "Extensión: 1,0 hectárea": "CANTIDAD",
+          "columna_4": "V/UNITARIO",
+          "columna_5": "V/TOTAL"
+        },
+        {
+          "23 de septiembre marzo de 2017": "SISTEMA DE RIEGO"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Gotero autocompensado 4 lph",
+          "Extensión: 1,0 hectárea": "1.100",
+          "columna_3": "Unidad",
+          "columna_4": "700",
+          "columna_5": "770.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Manguera polietilieno 2\"",
+          "Extensión: 1,0 hectárea": "8",
+          "columna_3": "Rollos",
+          "columna_4": "220.000",
+          "columna_5": "1.760.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Manguera polietilieno 1/2\"",
+          "Extensión: 1,0 hectárea": "40",
+          "columna_3": "Rollos",
+          "columna_4": "34.000",
+          "columna_5": "1.360.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Tuberia PVC 2\" RDE 41",
+          "Extensión: 1,0 hectárea": "100",
+          "columna_3": "Metro",
+          "columna_4": "5.000",
+          "columna_5": "500.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Tuberia 1 1/4\" RDE 26",
+          "Extensión: 1,0 hectárea": "40",
+          "columna_3": "Metro",
+          "columna_4": "3.000",
+          "columna_5": "120.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Tuberia PVC 1\" RDE 26",
+          "Extensión: 1,0 hectárea": "100",
+          "columna_3": "Metro",
+          "columna_4": "2.500",
+          "columna_5": "250.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Conector Espigo",
+          "Extensión: 1,0 hectárea": "60",
+          "columna_3": "Unidad",
+          "columna_4": "1.200",
+          "columna_5": "72.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Conectores 16 mm",
+          "Extensión: 1,0 hectárea": "25",
+          "columna_3": "Unidad",
+          "columna_4": "600",
+          "columna_5": "15.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Obturadores",
+          "Extensión: 1,0 hectárea": "60",
+          "columna_3": "Unidad",
+          "columna_4": "800",
+          "columna_5": "48.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Disco de anillos de 2\" 60 GPM",
+          "Extensión: 1,0 hectárea": "1",
+          "columna_3": "Unidad",
+          "columna_4": "350.000",
+          "columna_5": "350.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Ventosas 1\"",
+          "Extensión: 1,0 hectárea": "3",
+          "columna_3": "Unidad",
+          "columna_4": "35.000",
+          "columna_5": "105.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Registros de bola 2\" lisas",
+          "Extensión: 1,0 hectárea": "3",
+          "columna_3": "Unidad",
+          "columna_4": "20.000",
+          "columna_5": "60.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Ventury 3/4\"",
+          "Extensión: 1,0 hectárea": "1",
+          "columna_3": "Unidad",
+          "columna_4": "230.000",
+          "columna_5": "230.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Tanque polietileno 250 litros",
+          "Extensión: 1,0 hectárea": "1",
+          "columna_3": "Unidad",
+          "columna_4": "150.000",
+          "columna_5": "150.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Flanches para tanque 1\"",
+          "Extensión: 1,0 hectárea": "1",
+          "columna_3": "Unidad",
+          "columna_4": "8.000",
+          "columna_5": "8.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Codos 2\"",
+          "Extensión: 1,0 hectárea": "20",
+          "columna_3": "Unidad",
+          "columna_4": "4.500",
+          "columna_5": "90.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Tees 2\"",
+          "Extensión: 1,0 hectárea": "10",
+          "columna_3": "Unidad",
+          "columna_4": "5.500",
+          "columna_5": "55.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Bujes 2 X 1 1/4\"",
+          "Extensión: 1,0 hectárea": "10",
+          "columna_3": "Unidad",
+          "columna_4": "3.500",
+          "columna_5": "35.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Codos 1 1/4\"",
+          "Extensión: 1,0 hectárea": "30",
+          "columna_3": "Unidad",
+          "columna_4": "1.000",
+          "columna_5": "30.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Tees 1 1/4\"",
+          "Extensión: 1,0 hectárea": "7",
+          "columna_3": "Unidad",
+          "columna_4": "1.200",
+          "columna_5": "8.400"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Adaptadores macho 1 1/4\"",
+          "Extensión: 1,0 hectárea": "7",
+          "columna_3": "Unidad",
+          "columna_4": "800",
+          "columna_5": "5.600"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Registros de bola 1 1/4\" PVC lisas",
+          "Extensión: 1,0 hectárea": "7",
+          "columna_3": "Unidad",
+          "columna_4": "10.000",
+          "columna_5": "70.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "Diseño e instalación sistema riego",
+          "Extensión: 1,0 hectárea": "1",
+          "columna_3": "Unidad",
+          "columna_4": "4.000.000",
+          "columna_5": "4.000.000"
+        },
+        {
+          "23 de septiembre marzo de 2017": "TOTAL",
+          "columna_5": "10.092.000"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "table_index_on_page": 1,
+      "title_candidate": "DESCRIPCION",
+      "header_row_detected": [
+        "DESCRIPCION",
+        "UNIDAD",
+        "CANTIDAD",
+        "PRECIO/\nUNIDAD",
+        "VALOR",
+        "OBSERVACIONES"
+      ],
+      "data": [
+        {
+          "DESCRIPCION": "Semilla\nSemilla de Tilapia roja\nLabores\nPreparación estanque\nRecibo de alevinos\nSuministro de alimento\nCosecha\nCeladuria\nAsistencia técnica",
+          "UNIDAD": "Alevino\nJornal\nJornal\nJornal\nJornal\nJornal\nVisita",
+          "CANTIDAD": "8.000\n1,00\n0,25\n10,00\n3\n10\n5",
+          "PRECIO/\nUNIDAD": "120\n37.000\n37.000\n37.000\n37.000\n37.000\n37.000",
+          "VALOR": "960.000\n37.000\n9.250\n370.000\n111.000\n370.000\n185.000",
+          "OBSERVACIONES": "Densidad 5 animales/metro 2.\nAlevinos entre 8 a 10 gramos\nIncluye encalamiento, arreglo de\ntaludes y colocación de malla\n6 veces al dia durante 6 meses\n1/2 jornal/día por 7 días\nUltimos 30 días del ciclo.\nUna visita cada 15 dias"
+        },
+        {
+          "DESCRIPCION": "Subtotal",
+          "VALOR": "897.250"
+        },
+        {
+          "DESCRIPCION": "Insumos\nConcentrado Iniciación (2)\nConcentrado Engorde (2)\nMalla (3)\nCal\nFertilizante\nAgua y energia\nMortalidad 10%",
+          "UNIDAD": "Kgr.\nKgr.\nRollos\nBulto\nBulto\nMes\nUnd",
+          "CANTIDAD": "864\n3.456\n0\n1\n2\n5\n800",
+          "PRECIO/\nUNIDAD": "2.100\n1.450\n206.000\n6.180\n76.000\n15.000\n130",
+          "VALOR": "1.814.400\n5.011.200\n20.600\n6.180\n152.000\n75.000\n104.000",
+          "OBSERVACIONES": "Un alevino consume 540 gr de\nalimento en todo su proceso 8000\npeces. Equivale a 540 kg de\nconcentrando\nMojarra 38%\nMojarra 24%\nPara protección contra aves\nRollo de 2.5*150 metros\n20gr/metro2 de estanque.\nSe aplica con estanque vacio\nAplicar 1 vez/mes (10-30-10)\n10grs/metro2 de estanque\nRecambio del 5% en 24 horas\naireacion mecanica*\nLa mayor parte de la mortalidad\nocurre durante el alevinaje"
+        },
+        {
+          "DESCRIPCION": "Subtotal",
+          "VALOR": "7.183.380"
+        },
+        {
+          "DESCRIPCION": "Costo Total",
+          "VALOR": "9.040.630"
+        },
+        {
+          "DESCRIPCION": "INGRESOS"
+        },
+        {
+          "DESCRIPCION": "Valor de la producción",
+          "UNIDAD": "Kgr.",
+          "CANTIDAD": "2.880",
+          "PRECIO/\nUNIDAD": "4.500",
+          "VALOR": "12.960.000",
+          "OBSERVACIONES": "Cada pescado evicerado pesa 400\ngryse estimase cosecharan7200\ntilapias\nEn seis meses de produccion"
+        },
+        {
+          "DESCRIPCION": "Ingreso neto",
+          "VALOR": "3.919.370"
+        },
+        {
+          "DESCRIPCION": "Utilidad mes",
+          "VALOR": "653.228"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "table_index_on_page": 1,
+      "title_candidate": "RANGO DE PESO (Gr)",
+      "header_row_detected": [
+        "RANGO DE PESO (Gr)",
+        "Duracion\netapa en\ndias",
+        "Duracion en\ndias\nacumulada",
+        "Ganancia\npeso en\netapa en gr",
+        "Ganancia\npeso\nacumulada\nen gr/dia",
+        "Consumo de alimento concentrado\npor rengo de peso"
+      ],
+      "data": [
+        {
+          "RANGO DE PESO (Gr)": "1 - 8",
+          "Duracion\netapa en\ndias": "15",
+          "Duracion en\ndias\nacumulada": "15",
+          "Ganancia\npeso en\netapa en gr": "7",
+          "Ganancia\npeso\nacumulada\nen gr/dia": "0,47",
+          "Consumo de alimento concentrado\npor rengo de peso": "4,5"
+        },
+        {
+          "RANGO DE PESO (Gr)": "8 - 80",
+          "Duracion\netapa en\ndias": "60",
+          "Duracion en\ndias\nacumulada": "75",
+          "Ganancia\npeso en\netapa en gr": "73",
+          "Ganancia\npeso\nacumulada\nen gr/dia": "1,22",
+          "Consumo de alimento concentrado\npor rengo de peso": "60,0"
+        },
+        {
+          "RANGO DE PESO (Gr)": "80 - 120",
+          "Duracion\netapa en\ndias": "30",
+          "Duracion en\ndias\nacumulada": "100",
+          "Ganancia\npeso en\netapa en gr": "50",
+          "Ganancia\npeso\nacumulada\nen gr/dia": "1,67",
+          "Consumo de alimento concentrado\npor rengo de peso": "60,0"
+        },
+        {
+          "RANGO DE PESO (Gr)": "120 - 200",
+          "Duracion\netapa en\ndias": "30",
+          "Duracion en\ndias\nacumulada": "130",
+          "Ganancia\npeso en\netapa en gr": "80",
+          "Ganancia\npeso\nacumulada\nen gr/dia": "2,67",
+          "Consumo de alimento concentrado\npor rengo de peso": "120"
+        },
+        {
+          "RANGO DE PESO (Gr)": "200 - 380",
+          "Duracion\netapa en\ndias": "50",
+          "Duracion en\ndias\nacumulada": "180",
+          "Ganancia\npeso en\netapa en gr": "190",
+          "Ganancia\npeso\nacumulada\nen gr/dia": "3,80",
+          "Consumo de alimento concentrado\npor rengo de peso": "300"
+        },
+        {
+          "RANGO DE PESO (Gr)": "Producción teórica (animales) 8.000\nMortalida esperada 10%\nPerdidas por evisceración 12%\nConversión esperada 1,5 a 1.8\n(1) Evisceración: tilapia roja se comercializa viva. 6 personas evisceran 1.5 Ton./día ($180/kilo)\n(2) Consumo de alimento. Se asume el 20% de iniciación y el 80% de engorde con base en la conversión esperada.\n(3) Malla. La duración de la malla es de 5 años (10 cosechas).\nCalidad del agua\nTemperatura óptima ºC: 20 a 30\nOxígeno mg / lt: Menos de 3\npH: 7 – 8\nTransparencia: 40 a 45\n*\nTIPOS DE AIREACION.\n1. Natural:caídas de agua, escaleras, chorros, cascadas, sistemas de abanico.\n2. Mecánica: Motobombas, difusores, aireadores de paletas, aireadores de inyección de oxigeno\n3. Generadores de oxígeno líquido."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "table_index_on_page": 1,
+      "title_candidate": "ESTABLECIMIENTO AÑO 1",
+      "header_row_detected": [
+        "ESTABLECIMIENTO AÑO 1",
+        "columna_2",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "AÑO 2 IMPRODUCTIVO",
+        "columna_12",
+        "AÑO 3 IMPRODUCTIVO",
+        "columna_14",
+        "EN PRODUCCION",
+        "columna_16"
+      ],
+      "data": [
+        {
+          "ESTABLECIMIENTO AÑO 1": "ACTIVIDADES",
+          "columna_6": "P A T R O N",
+          "columna_9": "PRECIO\nUNITARIO",
+          "columna_10": "VALOR\nTOTAL",
+          "AÑO 2 IMPRODUCTIVO": "CANTIDAD",
+          "columna_12": "VALOR\nTOTAL",
+          "AÑO 3 IMPRODUCTIVO": "CANTIDAD",
+          "columna_14": "VALOR\nTOTAL",
+          "EN PRODUCCION": "CANTIDAD",
+          "columna_16": "VALOR\nTOTAL"
+        },
+        {
+          "columna_6": "PRODUCTO\nUTILIZADO",
+          "columna_7": "UNIDAD",
+          "columna_8": "CANTIDAD"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "1. LABORES"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "1.1 ÁREA DE CULTIVO",
+          "columna_10": "2.190,0"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "Tumba - Socola"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "Limpia Manual",
+          "columna_7": "Jornal",
+          "columna_8": "15,0",
+          "columna_9": "30,0",
+          "columna_10": "450,0"
+        },
+        {
+          "columna_2": "Trazado",
+          "columna_4": "Cacao y Sombrio",
+          "columna_7": "Jornal",
+          "columna_8": "6,0",
+          "columna_9": "30,0",
+          "columna_10": "180,0"
+        },
+        {
+          "columna_2": "Hoyado",
+          "columna_4": "Sombrio Incluye Aplicación Correcti",
+          "columna_7": "vo Jornal",
+          "columna_8": "10,0",
+          "columna_9": "30,0",
+          "columna_10": "300,0"
+        },
+        {
+          "columna_4": "Cacao",
+          "columna_6": "y Fertilizante Orgánico",
+          "columna_7": "Jornal",
+          "columna_8": "20,0",
+          "columna_9": "30,0",
+          "columna_10": "600,0"
+        },
+        {
+          "columna_2": "Otros",
+          "columna_4": "Arreglo y Desinfección de Colinos",
+          "columna_7": "Jornal",
+          "columna_8": "2,0",
+          "columna_9": "30,0",
+          "columna_10": "60,0"
+        },
+        {
+          "columna_4": "Acarreo Siembra Sombrio",
+          "columna_7": "Jornal",
+          "columna_8": "10,0",
+          "columna_9": "30,0",
+          "columna_10": "300,0"
+        },
+        {
+          "columna_4": "Acarreo Siembra Cacao",
+          "columna_7": "Jornal",
+          "columna_8": "10,0",
+          "columna_9": "30,0",
+          "columna_10": "300,0"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "1.2 SIEMBRA Y SOSTENIMIENTO",
+          "columna_10": "1.980,0",
+          "columna_12": "1.740,0",
+          "columna_14": "1.590,0",
+          "columna_16": "1.440,0"
+        },
+        {
+          "columna_2": "Siembra",
+          "columna_4": "Cacao",
+          "columna_7": "Jornal",
+          "columna_8": "10,0",
+          "columna_9": "30,0",
+          "columna_10": "300,0"
+        },
+        {
+          "columna_4": "colinos",
+          "columna_7": "jornal",
+          "columna_8": "10,0",
+          "columna_9": "30,0",
+          "columna_10": "300,0"
+        },
+        {
+          "columna_2": "Resiembra",
+          "columna_4": "Colinos",
+          "columna_7": "Jornal",
+          "columna_8": "1,0",
+          "columna_9": "30,0",
+          "columna_10": "30,0"
+        },
+        {
+          "columna_4": "Cacao",
+          "columna_7": "Jornal",
+          "columna_8": "2,0",
+          "columna_9": "30,0",
+          "columna_10": "60,0"
+        },
+        {
+          "columna_2": "Manejo de Sombrío"
+        },
+        {
+          "columna_2": "Sombrío Definitivo",
+          "columna_7": "jornal",
+          "columna_9": "30,0",
+          "AÑO 2 IMPRODUCTIVO": "3",
+          "columna_12": "90,0",
+          "AÑO 3 IMPRODUCTIVO": "1",
+          "columna_14": "30,0",
+          "EN PRODUCCION": "3",
+          "columna_16": "90,0"
+        },
+        {
+          "columna_2": "Sombrío Transitorio y Permanente",
+          "columna_7": "Jornal",
+          "columna_8": "10,0",
+          "columna_9": "30,0",
+          "columna_10": "300,0",
+          "AÑO 2 IMPRODUCTIVO": "7",
+          "columna_12": "210,0",
+          "AÑO 3 IMPRODUCTIVO": "7",
+          "columna_14": "210,0",
+          "EN PRODUCCION": "1",
+          "columna_16": "30,0"
+        },
+        {
+          "columna_2": "Apuntalada o Amarre Aéreo"
+        },
+        {
+          "columna_2": "Plateo Deschuponada"
+        },
+        {
+          "columna_2": "Deshije y Destronque",
+          "columna_7": "jornal",
+          "columna_9": "30,0",
+          "AÑO 2 IMPRODUCTIVO": "5",
+          "columna_12": "150,0",
+          "AÑO 3 IMPRODUCTIVO": "5",
+          "columna_14": "150,0"
+        },
+        {
+          "columna_2": "Poda y deschuponada",
+          "columna_7": "Jornal",
+          "columna_8": "3,0",
+          "columna_9": "30,0",
+          "columna_10": "90,0",
+          "AÑO 2 IMPRODUCTIVO": "4",
+          "columna_12": "120,0",
+          "AÑO 3 IMPRODUCTIVO": "6",
+          "columna_14": "180,0",
+          "EN PRODUCCION": "10",
+          "columna_16": "300,0"
+        },
+        {
+          "columna_2": "Control Manual de Malezas",
+          "columna_6": "Incluye Plateo",
+          "columna_7": "Jornal",
+          "columna_8": "20,0",
+          "columna_9": "30,0",
+          "columna_10": "600,0",
+          "AÑO 2 IMPRODUCTIVO": "25",
+          "columna_12": "750,0",
+          "AÑO 3 IMPRODUCTIVO": "20",
+          "columna_14": "600,0",
+          "EN PRODUCCION": "15",
+          "columna_16": "450,0"
+        },
+        {
+          "columna_2": "Aplicación de Herbicidas"
+        },
+        {
+          "columna_3": "Aplicación Pre - emergentes"
+        },
+        {
+          "columna_3": "Aplicación Post - emergentes"
+        },
+        {
+          "columna_2": "Aplicación de Fertilizantes",
+          "columna_7": "Jornal",
+          "columna_8": "7,0",
+          "columna_9": "30,0",
+          "columna_10": "210,0",
+          "AÑO 2 IMPRODUCTIVO": "9",
+          "columna_12": "270,0",
+          "AÑO 3 IMPRODUCTIVO": "9",
+          "columna_14": "270,0",
+          "EN PRODUCCION": "9",
+          "columna_16": "270,0"
+        },
+        {
+          "columna_2": "Control de Plagas y Enfermedades",
+          "columna_7": "Jornal",
+          "columna_8": "3,0",
+          "columna_9": "30,0",
+          "columna_10": "90,0",
+          "AÑO 2 IMPRODUCTIVO": "5",
+          "columna_12": "150,0",
+          "AÑO 3 IMPRODUCTIVO": "5",
+          "columna_14": "150,0",
+          "EN PRODUCCION": "10",
+          "columna_16": "300,0"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "1.3 COSECHA",
+          "columna_12": "600,0",
+          "columna_14": "630,0",
+          "columna_16": "1.200,0"
+        },
+        {
+          "columna_2": "Recolección",
+          "columna_5": "Beneficio cacao",
+          "columna_7": "jornal",
+          "columna_9": "30,0",
+          "AÑO 3 IMPRODUCTIVO": "10",
+          "columna_14": "300,0",
+          "EN PRODUCCION": "35",
+          "columna_16": "1.050,0"
+        },
+        {
+          "columna_5": "platano",
+          "columna_7": "jornal",
+          "columna_9": "30,0",
+          "AÑO 2 IMPRODUCTIVO": "20",
+          "columna_12": "600,0",
+          "AÑO 3 IMPRODUCTIVO": "11",
+          "columna_14": "330,0",
+          "EN PRODUCCION": "5",
+          "columna_16": "150,0"
+        },
+        {
+          "columna_2": "Pesada y Limpieza"
+        },
+        {
+          "columna_2": "Empacada"
+        },
+        {
+          "columna_2": "Clasificación"
+        },
+        {
+          "columna_3": "SUBTOTAL LABORES (Sume de 1.1 al 1.3)",
+          "columna_10": "4.170,0",
+          "columna_12": "2.340,0",
+          "columna_14": "2.220,0",
+          "columna_16": "2.640,0"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "2. INSUMOS"
+        },
+        {
+          "columna_2": "platulas de cacao injertado",
+          "columna_7": "Unidad",
+          "columna_8": "1.150,0",
+          "columna_9": "3,0",
+          "columna_10": "3.450,0"
+        },
+        {
+          "columna_2": "Sombrío Temporal",
+          "columna_7": "Colino",
+          "columna_8": "300,0",
+          "columna_9": "1,0",
+          "columna_10": "300,0"
+        },
+        {
+          "columna_2": "Sombrío Permanente",
+          "columna_7": "Arbol",
+          "columna_8": "30,0",
+          "columna_9": "3,0",
+          "columna_10": "90,0"
+        },
+        {
+          "columna_2": "Insecticidas",
+          "columna_6": "Malation",
+          "columna_7": "Litro",
+          "columna_8": "1,0",
+          "columna_9": "30,0",
+          "columna_10": "30,0",
+          "AÑO 2 IMPRODUCTIVO": "1",
+          "columna_12": "30,0",
+          "AÑO 3 IMPRODUCTIVO": "1",
+          "columna_14": "30,0",
+          "EN PRODUCCION": "2",
+          "columna_16": "60,0"
+        },
+        {
+          "columna_2": "Fungicidas",
+          "columna_6": "Mancozeb",
+          "columna_7": "Kilo / Litro",
+          "columna_8": "5,0",
+          "columna_9": "35,0",
+          "columna_10": "175,0",
+          "AÑO 2 IMPRODUCTIVO": "5",
+          "columna_12": "175,0",
+          "AÑO 3 IMPRODUCTIVO": "5",
+          "columna_14": "175,0",
+          "EN PRODUCCION": "6",
+          "columna_16": "210,0"
+        },
+        {
+          "columna_2": "Fertilizantes Simples",
+          "columna_6": "Potasio",
+          "columna_7": "Bulto",
+          "columna_8": "3,0",
+          "columna_9": "65,0",
+          "columna_10": "195,0",
+          "AÑO 2 IMPRODUCTIVO": "8",
+          "columna_12": "520,0",
+          "AÑO 3 IMPRODUCTIVO": "6",
+          "columna_14": "390,0",
+          "EN PRODUCCION": "6",
+          "columna_16": "390,0"
+        },
+        {
+          "columna_2": "Fertilizantes Simples Nitrogeno (Cacao: 5 Bulto",
+          "columna_7": "s) Bulto",
+          "columna_8": "5,0",
+          "columna_9": "65,0",
+          "columna_10": "325,0",
+          "AÑO 2 IMPRODUCTIVO": "3",
+          "columna_12": "195,0",
+          "AÑO 3 IMPRODUCTIVO": "3",
+          "columna_14": "195,0",
+          "EN PRODUCCION": "3",
+          "columna_16": "195,0"
+        },
+        {
+          "columna_2": "Fertilizantes Compuestos",
+          "columna_6": "Nitrogeno - Fósforo",
+          "columna_7": "Bulto",
+          "columna_8": "1,5",
+          "columna_9": "78,0",
+          "columna_10": "117,0",
+          "AÑO 2 IMPRODUCTIVO": "2",
+          "columna_12": "156,0",
+          "AÑO 3 IMPRODUCTIVO": "2",
+          "columna_14": "156,0",
+          "EN PRODUCCION": "2",
+          "columna_16": "156,0"
+        },
+        {
+          "columna_2": "Correctivos",
+          "columna_5": "Carbonato (Cacao: 10 Bult",
+          "columna_7": "os)Bulto",
+          "columna_8": "8,0",
+          "columna_9": "8,0",
+          "columna_10": "64,0",
+          "AÑO 2 IMPRODUCTIVO": "10",
+          "columna_12": "80,0",
+          "AÑO 3 IMPRODUCTIVO": "10",
+          "columna_14": "800,0",
+          "EN PRODUCCION": "10",
+          "columna_16": "80,0"
+        },
+        {
+          "columna_2": "Abono Orgánico",
+          "columna_7": "Tonelada",
+          "columna_8": "1,0",
+          "columna_9": "200,0",
+          "columna_10": "200,0",
+          "AÑO 3 IMPRODUCTIVO": "1",
+          "columna_14": "200,0",
+          "EN PRODUCCION": "1",
+          "columna_16": "200,0"
+        },
+        {
+          "columna_2": "Control Biológico"
+        },
+        {
+          "columna_4": "Micorrizas",
+          "columna_7": "Bulto",
+          "columna_8": "6,0",
+          "columna_9": "30,0",
+          "columna_10": "180,0"
+        },
+        {
+          "columna_3": "SUBTOTAL INSUMOS",
+          "columna_10": "5.126,0",
+          "columna_12": "1.156,0",
+          "columna_14": "1.946,0",
+          "columna_16": "1.291,0"
+        },
+        {
+          "columna_3": "TOTAL COSTOS POR HECTÁREA (Labores, Insumos)",
+          "columna_10": "9.296,0",
+          "columna_12": "3.496,0",
+          "columna_14": "4.166,0",
+          "columna_16": "3.931,0"
+        },
+        {
+          "ESTABLECIMIENTO AÑO 1": "Distancia de Siembra. Densidad.\nCacao: 3 mts en cuadro Cacao: 1.110 Arboles / Ha\nPlátano: 5 mts entre Hileras y 5 mts entre Pla n t a s Plátano: 300 Plantas / Ha\nSombrío Permanente: 18 mts en cuadro Sombrío Permanente: 30 Plantas / Ha\nRESUMEN\n1 RENDIMIENTO (Toneladas / Hectárea) cacao\n(Toneladas/hectarea) platano\n2 COSTOS DE PRODUCCIÓN (MIL$ / Hectárea) 9.296,0\n3 PRECIO PAGADO AL PRODUCTOR (MIL$ / Tn) cacao 5.300,0\nPRECIO PAGADO AL PRODUCTOR (MIL$ / Tn)platano 400,0\n4 INGRESO (MILES$ / Hectárea)\n5 UTILIDAD (MILE$ / Hectárea) -9.296,0"
+        },
+        {
+          "AÑO 2 IMPRODUCTIVO": "AÑO 2",
+          "AÑO 3 IMPRODUCTIVO": "AÑO 3",
+          "EN PRODUCCION": "PLENA PRODUCCION"
+        },
+        {
+          "AÑO 3 IMPRODUCTIVO": "0,80",
+          "EN PRODUCCION": "1,50"
+        },
+        {
+          "AÑO 2 IMPRODUCTIVO": "12,00",
+          "AÑO 3 IMPRODUCTIVO": "10,00",
+          "EN PRODUCCION": "2,00"
+        },
+        {
+          "AÑO 2 IMPRODUCTIVO": "-12.792,0",
+          "AÑO 3 IMPRODUCTIVO": "-12.158,0",
+          "EN PRODUCCION": "-7.289,0"
+        },
+        {
+          "AÑO 2 IMPRODUCTIVO": "6.000,0",
+          "AÑO 3 IMPRODUCTIVO": "6.000,0",
+          "EN PRODUCCION": "6.000,0"
+        },
+        {
+          "AÑO 2 IMPRODUCTIVO": "400,0",
+          "AÑO 3 IMPRODUCTIVO": "400,0",
+          "EN PRODUCCION": "400,0"
+        },
+        {
+          "AÑO 2 IMPRODUCTIVO": "4.800,0",
+          "AÑO 3 IMPRODUCTIVO": "8.800,0",
+          "EN PRODUCCION": "9.800,0"
+        },
+        {
+          "AÑO 2 IMPRODUCTIVO": "-7.992,0",
+          "AÑO 3 IMPRODUCTIVO": "-3.358,0",
+          "EN PRODUCCION": "2.511,0"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "table_index_on_page": 1,
+      "title_candidate": "Valor Total del Proyecto\nValor del Crédito",
+      "header_row_detected": [
+        "Valor Total del Proyecto\nValor del Crédito",
+        "253.840",
+        "columna_3",
+        "Periodicidad del Capital\nPeriodicidad de los Intereses",
+        "Semestral"
+      ],
+      "data": [
+        {
+          "253.840": "200.000",
+          "Semestral": "Semestral"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "Aporte de Recursos Propios 53.840",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "DTF",
+          "Semestral": "6,95%"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "Plazo (Meses)",
+          "253.840": "72",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "Puntos Adicionales (Spread)",
+          "Semestral": "10"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "Período de Gracia en Meses",
+          "253.840": "12",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "Interés E.A.( DTF+10) 17,65%"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "(MILES)",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "Tasas de Interés Semestral 8,46%"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "PERIODO SALDO AMORTIZACIÓN INTERESES TOTAL",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "PERIODO SALDO AMORTIZACIÓN INTERESES TOTAL"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "0 200.000 - - 0\n1 200.000 - - 0\n2 200.000 - - 0\n3 200.000 - - 0\n4 200.000 - - 0\n5 200.000 - - 0\n6 200.000 - 16.929 16.929\n7 200.000 - - 0\n8 200.000 - - 0\n9 200.000 - - 0\n10 200.000 - - 0\n11 200.000 - - 0\n12 200.000 - 16.929 16.929",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "13 200.000 - - 0\n14 200.000 - - 0\n15 200.000 - - 0\n16 200.000 - - 0\n17 200.000 - - 0\n18 200.000 20.000 16.929 36.929\n19 180.000 - - 0\n20 180.000 - - 0\n21 180.000 - - 0\n22 180.000 - - 0\n23 180.000 - - 0\n24 180.000 20.000 15.236 35.236"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "Total año 1 0 33.857 33.857",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "Total año 2 40.000 32.164 72.164"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "25 160.000 - - 0\n26 160.000 - - 0\n27 160.000 - - 0\n28 160.000 - - 0\n29 160.000 - - 0\n30 160.000 20.000 13.543 33.543\n31 140.000 - - 0\n32 140.000 - - 0\n33 140.000 - - 0\n34 140.000 - - 0\n35 140.000 - - 0\n36 140.000 20.000 11.850 31.850",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "37 120.000 - - 0\n38 120.000 - - 0\n39 120.000 - - 0\n40 120.000 - - 0\n41 120.000 - - 0\n42 120.000 20.000 10.157 30.157\n43 100.000 - - 0\n44 100.000 - - 0\n45 100.000 - - 0\n46 100.000 - - 0\n47 100.000 - - 0\n48 100.000 20.000 8.464 28.464"
+        },
+        {
+          "Valor Total del Proyecto\nValor del Crédito": "Total año 3 40.000 25.393 65.393",
+          "Periodicidad del Capital\nPeriodicidad de los Intereses": "Total año 4 40.000 18.621 58.621"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "table_index_on_page": 1,
+      "title_candidate": "49 80.000 - - 0\n50 80.000 - - 0\n51 80.000 - - 0\n52 80.000 - - 0\n53 80.000 - - 0\n54 80.000 20.000 6.771 26.771\n55 60.000 - - 0\n56 60.000 - - 0\n57 60.000 - - 0\n58 60.000 - - 0\n59 60.000 - - 0\n60 60.000 20.000 5.079 25.079",
+      "header_row_detected": [
+        "49 80.000 - - 0\n50 80.000 - - 0\n51 80.000 - - 0\n52 80.000 - - 0\n53 80.000 - - 0\n54 80.000 20.000 6.771 26.771\n55 60.000 - - 0\n56 60.000 - - 0\n57 60.000 - - 0\n58 60.000 - - 0\n59 60.000 - - 0\n60 60.000 20.000 5.079 25.079",
+        "columna_2",
+        "61 40.000 - - 0\n62 40.000 - - 0\n63 40.000 - - 0\n64 40.000 - - 0\n65 40.000 - - 0\n66 40.000 20.000 3.386 23.386\n67 20.000 - - 0\n68 20.000 - - 0\n69 20.000 - - 0\n70 20.000 - - 0\n71 20.000 - - 0\n72 20.000 20.000 1.693 21.693"
+      ],
+      "data": [
+        {
+          "49 80.000 - - 0\n50 80.000 - - 0\n51 80.000 - - 0\n52 80.000 - - 0\n53 80.000 - - 0\n54 80.000 20.000 6.771 26.771\n55 60.000 - - 0\n56 60.000 - - 0\n57 60.000 - - 0\n58 60.000 - - 0\n59 60.000 - - 0\n60 60.000 20.000 5.079 25.079": "Total Año 5 40.000 11.850 51.850",
+          "61 40.000 - - 0\n62 40.000 - - 0\n63 40.000 - - 0\n64 40.000 - - 0\n65 40.000 - - 0\n66 40.000 20.000 3.386 23.386\n67 20.000 - - 0\n68 20.000 - - 0\n69 20.000 - - 0\n70 20.000 - - 0\n71 20.000 - - 0\n72 20.000 20.000 1.693 21.693": "Total Año 6 40.000 5.079 45.079"
+        },
+        {
+          "49 80.000 - - 0\n50 80.000 - - 0\n51 80.000 - - 0\n52 80.000 - - 0\n53 80.000 - - 0\n54 80.000 20.000 6.771 26.771\n55 60.000 - - 0\n56 60.000 - - 0\n57 60.000 - - 0\n58 60.000 - - 0\n59 60.000 - - 0\n60 60.000 20.000 5.079 25.079": "73 0 - - 0\n74 0 - - 0\n75 0 - - 0\n76 0 - - 0\n77 0 - - 0\n78 0 - - 0\n79 0 - - 0\n80 0 - - 0\n81 0 - - 0\n82 0 - - 0\n83 0 - - 0\n84 0 - - 0",
+          "61 40.000 - - 0\n62 40.000 - - 0\n63 40.000 - - 0\n64 40.000 - - 0\n65 40.000 - - 0\n66 40.000 20.000 3.386 23.386\n67 20.000 - - 0\n68 20.000 - - 0\n69 20.000 - - 0\n70 20.000 - - 0\n71 20.000 - - 0\n72 20.000 20.000 1.693 21.693": "85 0 - - 0\n86 0 - - 0\n87 0 - - 0\n88 0 - - 0\n89 0 - - 0\n90 0 - - 0\n91 0 - - 0\n92 0 - - 0\n93 0 - - 0\n94 0 - - 0\n95 0 - - 0\n96 0 - - 0"
+        },
+        {
+          "49 80.000 - - 0\n50 80.000 - - 0\n51 80.000 - - 0\n52 80.000 - - 0\n53 80.000 - - 0\n54 80.000 20.000 6.771 26.771\n55 60.000 - - 0\n56 60.000 - - 0\n57 60.000 - - 0\n58 60.000 - - 0\n59 60.000 - - 0\n60 60.000 20.000 5.079 25.079": "Total Año 7 - - 0",
+          "61 40.000 - - 0\n62 40.000 - - 0\n63 40.000 - - 0\n64 40.000 - - 0\n65 40.000 - - 0\n66 40.000 20.000 3.386 23.386\n67 20.000 - - 0\n68 20.000 - - 0\n69 20.000 - - 0\n70 20.000 - - 0\n71 20.000 - - 0\n72 20.000 20.000 1.693 21.693": "Total Año 8 - - 0"
+        },
+        {
+          "49 80.000 - - 0\n50 80.000 - - 0\n51 80.000 - - 0\n52 80.000 - - 0\n53 80.000 - - 0\n54 80.000 20.000 6.771 26.771\n55 60.000 - - 0\n56 60.000 - - 0\n57 60.000 - - 0\n58 60.000 - - 0\n59 60.000 - - 0\n60 60.000 20.000 5.079 25.079": "97 0 - - 0\n98 0 - - 0\n99 0 - - 0\n100 0 - - 0\n101 0 - - 0\n102 0 - - 0\n103 0 - - 0\n104 0 - - 0\n105 0 - - 0\n106 0 - - 0\n107 0 - - 0\n108 0 - - 0",
+          "61 40.000 - - 0\n62 40.000 - - 0\n63 40.000 - - 0\n64 40.000 - - 0\n65 40.000 - - 0\n66 40.000 20.000 3.386 23.386\n67 20.000 - - 0\n68 20.000 - - 0\n69 20.000 - - 0\n70 20.000 - - 0\n71 20.000 - - 0\n72 20.000 20.000 1.693 21.693": "109 0 - - 0\n110 0 - - 0\n111 0 - - 0\n112 0 - - 0\n113 0 - - 0\n114 0 - - 0\n115 0 - - 0\n116 0 - - 0\n117 0 - - 0\n118 0 - - 0\n119 0 - - 0\n120 0 - - 0"
+        },
+        {
+          "49 80.000 - - 0\n50 80.000 - - 0\n51 80.000 - - 0\n52 80.000 - - 0\n53 80.000 - - 0\n54 80.000 20.000 6.771 26.771\n55 60.000 - - 0\n56 60.000 - - 0\n57 60.000 - - 0\n58 60.000 - - 0\n59 60.000 - - 0\n60 60.000 20.000 5.079 25.079": "Total Año 9 - - 0",
+          "61 40.000 - - 0\n62 40.000 - - 0\n63 40.000 - - 0\n64 40.000 - - 0\n65 40.000 - - 0\n66 40.000 20.000 3.386 23.386\n67 20.000 - - 0\n68 20.000 - - 0\n69 20.000 - - 0\n70 20.000 - - 0\n71 20.000 - - 0\n72 20.000 20.000 1.693 21.693": "Total Año 10 - - 0"
+        }
+      ]
+    }
+  ]
+}

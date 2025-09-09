@@ -1,0 +1,1593 @@
+{
+  "file_name": "18_03_2021_09_53_44_Uid780_Adj_Sid[112177].pdf",
+  "tables": [
+    {
+      "page": 1,
+      "table_index_on_page": 2,
+      "title_candidate": "I. DISPONIBILIDAD ACTUAL Y PROYECCIÓN TÉCNICA\nA. INFORMACIÓN AGRÍCOLA Y FORESTAL",
+      "header_row_detected": [
+        "CULTIVO",
+        "ACTUAL\nHAS",
+        "NUEVO\nHAS",
+        "FECHA\nSIEMBRA",
+        "PRODUCCION (Toneladas)",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9"
+      ],
+      "data": [
+        {
+          "PRODUCCION (Toneladas)": "Año 1",
+          "columna_6": "Año 2",
+          "columna_7": "Año 3",
+          "columna_8": "Año 4"
+        },
+        {
+          "CULTIVO": "Areas en pastos",
+          "ACTUAL\nHAS": "1 17,00"
+        },
+        {
+          "CULTIVO": "Areas en pastos nuevas"
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "table_index_on_page": 2,
+      "title_candidate": "B. INFORMACIÓN PECUARIA\nB.1. BOVINOS",
+      "header_row_detected": [
+        "PROYECCIÓN DE EXISTENCIAS",
+        "columna_2",
+        "columna_3",
+        "columna_4",
+        "ACTUAL",
+        "Año 1",
+        "Año 2",
+        "Año 3",
+        "Año 4",
+        "Año 5"
+      ],
+      "data": [
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "1",
+          "columna_2": "VACAS PARIDAS",
+          "ACTUAL": "80",
+          "Año 1": "80",
+          "Año 2": "82",
+          "Año 3": "111",
+          "Año 4": "149",
+          "Año 5": "168"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "2",
+          "columna_2": "COMPRA VACAS PARIDAS",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "3",
+          "columna_2": "MORTALIDAD VACAS PARIDAS ( %)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "4",
+          "columna_2": "MORTALIDAD VACAS PARIDAS ( N)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "1",
+          "Año 4": "1",
+          "Año 5": "1"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "5",
+          "columna_2": "VENTA VACAS PARIDAS (%)",
+          "Año 1": "3%",
+          "Año 2": "8%",
+          "Año 3": "15%",
+          "Año 4": "15%",
+          "Año 5": "15%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "6",
+          "columna_2": "VENTA VACAS PARIDAS (N°)",
+          "Año 1": "2",
+          "Año 2": "6",
+          "Año 3": "16",
+          "Año 4": "22",
+          "Año 5": "25"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "7",
+          "columna_2": "TOTAL VACAS PARIDAS",
+          "Año 1": "78",
+          "Año 2": "76",
+          "Año 3": "94",
+          "Año 4": "126",
+          "Año 5": "142"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "8",
+          "columna_2": "VACAS ESCOTERAS / HORRAS",
+          "ACTUAL": "7",
+          "Año 1": "7",
+          "Año 2": "39",
+          "Año 3": "34",
+          "Año 4": "26",
+          "Año 5": "19"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "9",
+          "columna_2": "COMPRA ESCOTERAS / HORRAS",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "10",
+          "columna_2": "MORTALIDAD ESCOTERAS / HORRAS ( %)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "11",
+          "columna_2": "MORTALIDAD ESCOTERAS / HORRAS (N)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "12",
+          "columna_2": "VENTA ESCOTERAS / HORRAS (%)",
+          "Año 1": "20%",
+          "Año 2": "15%",
+          "Año 3": "25%",
+          "Año 4": "30%",
+          "Año 5": "30%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "13",
+          "columna_2": "VENTA ESCOTERAS / HORRAS (N°)",
+          "Año 1": "1",
+          "Año 2": "5",
+          "Año 3": "8",
+          "Año 4": "7",
+          "Año 5": "5"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "14",
+          "columna_2": "TOTAL VACAS ESCOTERAS",
+          "Año 1": "6",
+          "Año 2": "34",
+          "Año 3": "26",
+          "Año 4": "19",
+          "Año 5": "14"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "15",
+          "columna_2": "NOVILLAS DE VIENTRE",
+          "ACTUAL": "38",
+          "Año 1": "38",
+          "Año 2": "38",
+          "Año 3": "64",
+          "Año 4": "49",
+          "Año 5": "59"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "16",
+          "columna_2": "COMPRA NOVILLAS DE VIENTRE",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "17",
+          "columna_2": "MORTALIDAD NOVILLAS DE VIENTRE ( %)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "18",
+          "columna_2": "MORTALIDAD NOVILLAS DE VIENTRE ( N)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "19",
+          "columna_2": "VENTA NOVILLAS DE VIENTRE (%)",
+          "Año 1": "5%",
+          "Año 2": "10%",
+          "Año 3": "15%",
+          "Año 4": "15%",
+          "Año 5": "15%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "20",
+          "columna_2": "VENTA NOVILLAS DE VIENTRE (N°)",
+          "Año 1": "1",
+          "Año 2": "3",
+          "Año 3": "9",
+          "Año 4": "7",
+          "Año 5": "8"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "21",
+          "columna_2": "TOTAL NOVILLAS DE VIENTRE",
+          "Año 1": "37",
+          "Año 2": "35",
+          "Año 3": "55",
+          "Año 4": "42",
+          "Año 5": "51"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "22",
+          "columna_2": "TOTAL VIENTRES",
+          "ACTUAL": "125",
+          "Año 1": "121",
+          "Año 2": "145",
+          "Año 3": "175",
+          "Año 4": "187",
+          "Año 5": "207"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "23",
+          "columna_2": "NATALIDAD (%)",
+          "Año 1": "68%",
+          "Año 2": "68%",
+          "Año 3": "68%",
+          "Año 4": "68%",
+          "Año 5": "68%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "24",
+          "columna_2": "TOTAL NACIMIENTOS",
+          "Año 1": "82",
+          "Año 2": "98",
+          "Año 3": "119",
+          "Año 4": "127",
+          "Año 5": "140"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "25",
+          "columna_2": "MORTALIDAD CRÍAS ( %)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "26",
+          "columna_2": "MUERTES CRÍAS (No)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "1",
+          "Año 4": "1",
+          "Año 5": "1"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "27",
+          "columna_2": "TOTAL CRÍAS",
+          "Año 1": "82",
+          "Año 2": "98",
+          "Año 3": "118",
+          "Año 4": "126",
+          "Año 5": "139"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "28",
+          "columna_2": "MACHOS DE 0 - 1 AÑO",
+          "ACTUAL": "21",
+          "Año 1": "62",
+          "Año 2": "49",
+          "Año 3": "59",
+          "Año 4": "63",
+          "Año 5": "70"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "29",
+          "columna_2": "COMPRA MACHOS DE 0 - 1 AÑO",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "30",
+          "columna_2": "VENTA MACHOS DE 0 - 1 AÑO (%)",
+          "Año 1": "100%",
+          "Año 2": "100%",
+          "Año 3": "100%",
+          "Año 4": "100%",
+          "Año 5": "100%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "31",
+          "columna_2": "VENTA MACHOS DE 0 - 1 AÑO (N°)",
+          "Año 1": "62",
+          "Año 2": "49",
+          "Año 3": "59",
+          "Año 4": "63",
+          "Año 5": "69"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "32",
+          "columna_2": "TOTAL MACHOS DE 0 - 1 AÑO",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "1"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "33",
+          "columna_2": "HEMBRAS DE 0 - 1 AÑO",
+          "ACTUAL": "23",
+          "Año 1": "64",
+          "Año 2": "49",
+          "Año 3": "59",
+          "Año 4": "63",
+          "Año 5": "70"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "34",
+          "columna_2": "COMPRA HEMBRAS DE 0 - 1 AÑO",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "35",
+          "columna_2": "VENTA HEMBRAS DE 0 - 1 AÑO (%)",
+          "Año 1": "0%",
+          "Año 2": "0%",
+          "Año 3": "0%",
+          "Año 4": "0%",
+          "Año 5": "0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "36",
+          "columna_2": "VENTA HEMBRAS DE 0 - 1 AÑO (N°)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "37",
+          "columna_2": "TOTAL HEMBRAS DE 0 - 1 AÑO",
+          "Año 1": "64",
+          "Año 2": "49",
+          "Año 3": "59",
+          "Año 4": "63",
+          "Año 5": "70"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "38",
+          "columna_2": "MACHOS DE 1 - 2 AÑOS",
+          "ACTUAL": "21",
+          "Año 1": "21",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "39",
+          "columna_2": "COMPRA MACHOS DE 1 - 2 AÑOS",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "40",
+          "columna_2": "MORTALIDAD MACHOS DE 1 - 2 AÑOS (%)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "41",
+          "columna_2": "MORTALIDAD MACHOS DE 1 - 2 AÑOS (N°)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "42",
+          "columna_2": "VENTA MACHOS DE 1 - 2 AÑOS (%)",
+          "Año 1": "0%",
+          "Año 2": "0%",
+          "Año 3": "0%",
+          "Año 4": "0%",
+          "Año 5": "0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "43",
+          "columna_2": "VENTA MACHOS DE 1 - 2 AÑOS (N°)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "44",
+          "columna_2": "TOTAL MACHOS DE 1 - 2 AÑOS",
+          "Año 1": "21",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "45",
+          "columna_2": "HEMBRAS DE 1 - 2 AÑOS",
+          "ACTUAL": "38",
+          "Año 1": "38",
+          "Año 2": "64",
+          "Año 3": "49",
+          "Año 4": "59",
+          "Año 5": "63"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "46",
+          "columna_2": "COMPRA HEMBRAS DE 1 - 2 AÑOS",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "47",
+          "columna_2": "MORTALIDAD HEMBRAS DE 1 - 2 AÑOS (%)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "48",
+          "columna_2": "MORTALIDAD HEMBRAS DE 1 - 2 AÑOS (N°)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "49",
+          "columna_2": "VENTA HEMBRAS DE 1 - 2 AÑOS (%)",
+          "Año 1": "0%",
+          "Año 2": "0%",
+          "Año 3": "0%",
+          "Año 4": "0%",
+          "Año 5": "0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "50",
+          "columna_2": "VENTA HEMBRAS DE 1 - 2 AÑOS (N°)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "51",
+          "columna_2": "TOTAL HEMBRAS DE 1 - 2 AÑOS",
+          "Año 1": "38",
+          "Año 2": "64",
+          "Año 3": "49",
+          "Año 4": "59",
+          "Año 5": "63"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "52",
+          "columna_2": "MACHOS DE 2 - 3 AÑOS",
+          "ACTUAL": "89",
+          "Año 1": "89",
+          "Año 2": "21",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "53",
+          "columna_2": "COMPRA MACHOS DE 2 - 3 AÑOS",
+          "Año 1": "0",
+          "Año 2": "60",
+          "Año 3": "90",
+          "Año 4": "80",
+          "Año 5": "80"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "54",
+          "columna_2": "MORTALIDAD MACHOS DE 2 - 3 AÑOS (%)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "55",
+          "columna_2": "MORTALIDAD MACHOS DE 2 - 3 AÑOS (N°)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "56",
+          "columna_2": "VENTA MACHOS DE 2 - 3 AÑOS (%)",
+          "Año 1": "100%",
+          "Año 2": "100%",
+          "Año 3": "100%",
+          "Año 4": "100%",
+          "Año 5": "100%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "57",
+          "columna_2": "VENTA MACHOS DE 2 - 3 AÑOS (N°)",
+          "Año 1": "89",
+          "Año 2": "81",
+          "Año 3": "90",
+          "Año 4": "80",
+          "Año 5": "80"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "58",
+          "columna_2": "TOTAL MACHOS DE 2 - 3 AÑOS",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "59",
+          "columna_2": "TOROS Y TORETES",
+          "ACTUAL": "5",
+          "Año 1": "5",
+          "Año 2": "5",
+          "Año 3": "5",
+          "Año 4": "5",
+          "Año 5": "5"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "60",
+          "columna_2": "COMPRA DE TOROS Y/O TORETES",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "61",
+          "columna_2": "MORTALIDAD TOROS Y TORETES (%)",
+          "Año 1": "1,0%",
+          "Año 2": "1,0%",
+          "Año 3": "1,0%",
+          "Año 4": "1,0%",
+          "Año 5": "1,0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "62",
+          "columna_2": "MORTALIDAD TOROS Y TORETES (N°)",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "63",
+          "columna_2": "VENTA TOROS Y TORETES (No)",
+          "Año 1": "-",
+          "Año 2": "-",
+          "Año 3": "-",
+          "Año 4": "-",
+          "Año 5": "-"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "64",
+          "columna_2": "TOTAL TOROS Y/O TORETES",
+          "Año 1": "5",
+          "Año 2": "5",
+          "Año 3": "5",
+          "Año 4": "5",
+          "Año 5": "5"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "65",
+          "columna_2": "TOTAL GANADO",
+          "ACTUAL": "322",
+          "Año 1": "249",
+          "Año 2": "263",
+          "Año 3": "288",
+          "Año 4": "314",
+          "Año 5": "345"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "66",
+          "columna_2": "LITROS DE LECHE DIARIOS POR VACA",
+          "ACTUAL": "0",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "67",
+          "columna_2": "No. DIAS POR LACTANCIA",
+          "ACTUAL": "120",
+          "Año 1": "120",
+          "Año 2": "120",
+          "Año 3": "120",
+          "Año 4": "120",
+          "Año 5": "120"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "68",
+          "columna_2": "TOTAL LECHE PRODUCIDA EN EL AÑO",
+          "ACTUAL": "0",
+          "Año 1": "0",
+          "Año 2": "0",
+          "Año 3": "0",
+          "Año 4": "0",
+          "Año 5": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "69",
+          "columna_2": "HECTÁREAS EN PASTOS",
+          "ACTUAL": "117,00",
+          "Año 1": "117,00",
+          "Año 2": "117,00",
+          "Año 3": "117,00",
+          "Año 4": "117,00",
+          "Año 5": "117,00"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "70",
+          "columna_2": "U.G.G./HA",
+          "Año 1": "1,81",
+          "Año 2": "2,06",
+          "Año 3": "2,32",
+          "Año 4": "2,54",
+          "Año 5": "2,80"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "table_index_on_page": 2,
+      "title_candidate": "",
+      "header_row_detected": [
+        "A",
+        "COSTOS DE PRODUCCIÓN",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7"
+      ],
+      "data": [
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS DIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "a. Agrícola y Forestal",
+          "columna_3": "Año 1",
+          "columna_4": "Año 2",
+          "columna_5": "Año 3",
+          "columna_6": "Año 4"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos: Semilla, fertilizantes, etc"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mecanización (Labores culturales para preparar el terreno)"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de obra"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Recolección y Cosecha"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros (riego, entre otros)"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL a"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "b. Pecuario y Pesquero"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos y suplementos",
+          "columna_3": "12.244,56",
+          "columna_4": "12.853,07",
+          "columna_5": "13.763,66",
+          "columna_6": "15.223,18"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de Obra",
+          "columna_3": "40.424,00",
+          "columna_4": "40.424,00",
+          "columna_5": "40.424,00",
+          "columna_6": "40.424,00"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mantenimiento de praderas",
+          "columna_3": "150,00",
+          "columna_4": "150,00",
+          "columna_5": "150,00",
+          "columna_6": "150,00"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros",
+          "columna_3": "2.810,00",
+          "columna_4": "2.810,00",
+          "columna_5": "2.810,00",
+          "columna_6": "2.810,00"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL b",
+          "columna_3": "55.628,56",
+          "columna_4": "56.237,07",
+          "columna_5": "57.147,66",
+          "columna_6": "58.607,18"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "c. Comercializacion y servicios de apoyo"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Compra de materia prima y/o inventario",
+          "columna_3": "190.000,00",
+          "columna_4": "116.160,00",
+          "columna_5": "174.240,00",
+          "columna_6": "154.880,00"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de obra"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Transporte"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL c",
+          "columna_3": "190.000,00",
+          "columna_4": "116.160,00",
+          "columna_5": "174.240,00",
+          "columna_6": "154.880,00"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTOS DIRECTOS (a+b+c)",
+          "columna_3": "245.628,56",
+          "columna_4": "172.397,07",
+          "columna_5": "231.387,66",
+          "columna_6": "213.487,18"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS INDIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Arrendamiento",
+          "columna_3": "-",
+          "columna_4": "-",
+          "columna_5": "-",
+          "columna_6": "-"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Administración"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros imprevistos",
+          "columna_3": "-",
+          "columna_4": "-",
+          "columna_5": "-",
+          "columna_6": "-"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTOS INDIRECTOS",
+          "columna_3": "-",
+          "columna_4": "-",
+          "columna_5": "-",
+          "columna_6": "-"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTO DE PRODUCCIÓN (Directos+Indirectos)",
+          "columna_3": "245.628,56",
+          "columna_4": "172.397,07",
+          "columna_5": "231.387,66",
+          "columna_6": "213.487,18"
+        },
+        {
+          "A": "B. PLAN DE AMORTIZACION Año 1 Año 2 Año 3 Año 4 Año 5"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "PLAN DE AMORTIZACION",
+          "columna_3": "Año 1",
+          "columna_4": "Año 2",
+          "columna_5": "Año 3",
+          "columna_6": "Año 4"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "FECHA PAGO"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "VLR DESEMBOLSO",
+          "columna_3": "150.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SALDO INICIAL",
+          "columna_3": "150.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "AMORTIZACION A CAPITAL",
+          "columna_3": "30.000",
+          "columna_4": "30.000",
+          "columna_5": "30.000",
+          "columna_6": "30.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "PAGO DE INTERESES",
+          "columna_3": "16.173",
+          "columna_4": "12.768",
+          "columna_5": "9.364",
+          "columna_6": "5.959"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SALDO FINAL",
+          "columna_3": "120.000",
+          "columna_4": "90.000",
+          "columna_5": "60.000",
+          "columna_6": "30.000"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 1,
+      "title_candidate": "",
+      "header_row_detected": [
+        "A",
+        "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "columna_11"
+      ],
+      "data": [
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "PERIODOS"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Producto",
+          "columna_3": "Tipo Producto",
+          "columna_4": "Unidad",
+          "columna_5": "Vr Unitario",
+          "columna_7": "Año 1",
+          "columna_8": "Año 2",
+          "columna_9": "Año 3",
+          "columna_10": "Año 4"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "1",
+          "columna_3": "Venta de\nLeche",
+          "columna_4": "LTS",
+          "columna_6": "No",
+          "columna_7": "0",
+          "columna_8": "0",
+          "columna_9": "0",
+          "columna_10": "0"
+        },
+        {
+          "columna_5": "$0,00",
+          "columna_6": "Valor",
+          "columna_7": "$ -",
+          "columna_8": "$ -",
+          "columna_9": "$ -",
+          "columna_10": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "2",
+          "columna_3": "Vacas Paridas",
+          "columna_4": "UND",
+          "columna_5": "$2.160,00",
+          "columna_6": "No",
+          "columna_7": "2",
+          "columna_8": "6",
+          "columna_9": "16",
+          "columna_10": "22"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ 4 .320",
+          "columna_8": "$ 1 2.960",
+          "columna_9": "$ 3 4.560",
+          "columna_10": "$ 4 7.520"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "3",
+          "columna_3": "Vacas Horra",
+          "columna_4": "UND",
+          "columna_5": "$1.760,00",
+          "columna_6": "No",
+          "columna_7": "1",
+          "columna_8": "5",
+          "columna_9": "8",
+          "columna_10": "7"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ 1 .760",
+          "columna_8": "$ 8 .800",
+          "columna_9": "$ 1 4.080",
+          "columna_10": "$ 1 2.320"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "4",
+          "columna_3": "Novillas de\nvientre",
+          "columna_4": "UND",
+          "columna_5": "$1.092,00",
+          "columna_6": "No",
+          "columna_7": "1",
+          "columna_8": "3",
+          "columna_9": "9",
+          "columna_10": "7"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ 1 .092",
+          "columna_8": "$ 3 .276",
+          "columna_9": "$ 9 .828",
+          "columna_10": "$ 7 .644"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "5",
+          "columna_3": "Crías macho",
+          "columna_4": "UND",
+          "columna_5": "$799,00",
+          "columna_6": "No",
+          "columna_7": "62",
+          "columna_8": "49",
+          "columna_9": "59",
+          "columna_10": "63"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ 4 9.538",
+          "columna_8": "$ 3 9.151",
+          "columna_9": "$ 4 7.141",
+          "columna_10": "$ 5 0.337"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "6",
+          "columna_3": "Crías hembra",
+          "columna_4": "UND",
+          "columna_5": "$602,00",
+          "columna_6": "No",
+          "columna_7": "0",
+          "columna_8": "0",
+          "columna_9": "0",
+          "columna_10": "0"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ -",
+          "columna_8": "$ -",
+          "columna_9": "$ -",
+          "columna_10": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "7",
+          "columna_3": "Machos de\nlevante",
+          "columna_4": "UND",
+          "columna_5": "$1.353,00",
+          "columna_6": "No",
+          "columna_7": "0",
+          "columna_8": "0",
+          "columna_9": "0",
+          "columna_10": "0"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ -",
+          "columna_8": "$ -",
+          "columna_9": "$ -",
+          "columna_10": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "8",
+          "columna_3": "Hembras de\nlevante",
+          "columna_4": "UND",
+          "columna_5": "$814,00",
+          "columna_6": "No",
+          "columna_7": "0",
+          "columna_8": "0",
+          "columna_9": "0",
+          "columna_10": "0"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ -",
+          "columna_8": "$ -",
+          "columna_9": "$ -",
+          "columna_10": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "9",
+          "columna_3": "Machos de\nceba",
+          "columna_4": "UND",
+          "columna_5": "$2.548,00",
+          "columna_6": "No",
+          "columna_7": "89",
+          "columna_8": "81",
+          "columna_9": "90",
+          "columna_10": "80"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ 2 26.772",
+          "columna_8": "$ 2 06.388",
+          "columna_9": "$ 2 29.320",
+          "columna_10": "$ 2 03.840"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "10",
+          "columna_3": "Toros y toretes",
+          "columna_4": "UND",
+          "columna_5": "$2.700,00",
+          "columna_6": "No",
+          "columna_7": "0",
+          "columna_8": "0",
+          "columna_9": "0",
+          "columna_10": "0"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "$ -",
+          "columna_8": "$ -",
+          "columna_9": "$ -",
+          "columna_10": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL INGRESOS (SUMA 1+2+3+4+5+6+7+8+9+10)",
+          "columna_7": "$ 2 83.482",
+          "columna_8": "$ 2 70.575",
+          "columna_9": "$ 3 34.929",
+          "columna_10": "$ 3 21.661"
+        },
+        {
+          "A": "B",
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "ESTADO DE INGRESOS Y EGRESOS"
+        },
+        {
+          "A": "INGRESOS"
+        },
+        {
+          "columna_7": "Año 1",
+          "columna_8": "Año 2",
+          "columna_9": "Año 3",
+          "columna_10": "Año 4"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Ingresos generados por actividades agropecuarias/agroindustriales",
+          "columna_7": "$ 2 83.482",
+          "columna_8": "$ 2 70.575",
+          "columna_9": "$ 3 34.929",
+          "columna_10": "$ 3 21.661"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Valor del presente crédito",
+          "columna_7": "$ 1 50.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Aportes con recursos propios al proyecto",
+          "columna_7": "$ 4 0.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Total Otros Ingresos",
+          "columna_7": "$ -",
+          "columna_8": "$ -",
+          "columna_9": "$ -",
+          "columna_10": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL INGRESOS",
+          "columna_7": "$ 4 73.482",
+          "columna_8": "$ 2 70.575",
+          "columna_9": "$ 3 34.929",
+          "columna_10": "$ 3 21.661"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "EGRESOS"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Valor de la inversión + costos de producción",
+          "columna_7": "$ 2 45.629",
+          "columna_8": "$ 1 72.397",
+          "columna_9": "$ 2 31.388",
+          "columna_10": "$ 2 13.487"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Amortización a capital del presente crédito",
+          "columna_7": "$ 3 0.000",
+          "columna_8": "$ 3 0.000",
+          "columna_9": "$ 3 0.000",
+          "columna_10": "$ 3 0.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Pago de Intereses del presente crédito",
+          "columna_7": "$ 1 6.173",
+          "columna_8": "$ 1 2.768",
+          "columna_9": "$ 9 .364",
+          "columna_10": "$ 5 .959"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Total Otros Egresos",
+          "columna_7": "$ -",
+          "columna_8": "$ -",
+          "columna_9": "$ -",
+          "columna_10": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL EGRESOS",
+          "columna_7": "$ 2 91.802",
+          "columna_8": "$ 2 15.166",
+          "columna_9": "$ 2 70.751",
+          "columna_10": "$ 2 49.446"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "EXCEDENTE (DEFICIT)",
+          "columna_7": "$ 1 81.680",
+          "columna_8": "$ 5 5.409",
+          "columna_9": "$ 6 4.178",
+          "columna_10": "$ 7 2.215"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 1,
+      "title_candidate": "COSTOS DIRECTOS",
+      "header_row_detected": [
+        "AÑOS",
+        "columna_2",
+        "Años 1",
+        "Años 2",
+        "Años 3",
+        "Años 4",
+        "Años 5",
+        "TOTAL"
+      ],
+      "data": [
+        {
+          "AÑOS": "1.\n2.\n3.\n4.\n5.\n6.",
+          "columna_2": "Manejo Administrativo\nManejo de Praderas\nManejo Nutricional\nManejo Sanitario\nManejo Ganadero\nManejo Reproductivo",
+          "Años 1": "$ 2.961\n$ 28.407\n$ 20.612\n$ 1.938\n$ 1.230\n$ 0",
+          "Años 2": "$ 2.961\n$ 28.407\n$ 21.105\n$ 2.054\n$ 1.230\n$ 0",
+          "Años 3": "$ 2.961\n$ 28.407\n$ 21.802\n$ 2.267\n$ 1.230\n$ 0",
+          "Años 4": "$ 2.961\n$ 28.407\n$ 22.960\n$ 2.569\n$ 1.230\n$ 0",
+          "Años 5": "$ 2.961\n$ 28.407\n$ 23.605\n$ 2.790\n$ 1.230\n$ 0",
+          "TOTAL": "$ 14.806\n$ 142.036\n$ 110.085\n$ 11.617\n$ 6.150\n$ 0"
+        },
+        {
+          "AÑOS": "COSTOS INDIRECTOS"
+        },
+        {
+          "AÑOS": "7.",
+          "columna_2": "Costos Indirectos",
+          "Años 1": "$ 480",
+          "Años 2": "$ 480",
+          "Años 3": "$ 480",
+          "Años 4": "$ 480",
+          "Años 5": "$ 480",
+          "TOTAL": "$ 2.400"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 2,
+      "title_candidate": "Total Costos Directos",
+      "header_row_detected": [
+        "Total Costos Directos",
+        "$ 55.149",
+        "$ 55.757",
+        "$ 56.668",
+        "$ 58.127",
+        "$ 58.994",
+        "$ 284.694"
+      ],
+      "data": [
+        {
+          "Total Costos Directos": "Total Costos Indirectos",
+          "$ 55.149": "$ 480",
+          "$ 55.757": "$ 480",
+          "$ 56.668": "$ 480",
+          "$ 58.127": "$ 480",
+          "$ 58.994": "$ 480",
+          "$ 284.694": "$ 2.400"
+        },
+        {
+          "Total Costos Directos": "Total Costos Hato",
+          "$ 55.149": "$ 55.629",
+          "$ 55.757": "$ 56.237",
+          "$ 56.668": "$ 57.148",
+          "$ 58.127": "$ 58.607",
+          "$ 58.994": "$ 59.474",
+          "$ 284.694": "$ 287.094"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 3,
+      "title_candidate": "PARTICIPACIÓN DE INGRESOS",
+      "header_row_detected": [
+        "PARTICIPACIÓN DE INGRESOS",
+        "Años 1",
+        "Años 2",
+        "Años 3",
+        "Años 4",
+        "Años 5"
+      ],
+      "data": [
+        {
+          "PARTICIPACIÓN DE INGRESOS": "LECHE",
+          "Años 1": "0%",
+          "Años 2": "0%",
+          "Años 3": "0%",
+          "Años 4": "0%",
+          "Años 5": "0%"
+        },
+        {
+          "PARTICIPACIÓN DE INGRESOS": "CARNE",
+          "Años 1": "100%",
+          "Años 2": "100%",
+          "Años 3": "100%",
+          "Años 4": "100%",
+          "Años 5": "100%"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 4,
+      "title_candidate": "Costo por cabeza (Mensual)",
+      "header_row_detected": [
+        "Costo por cabeza (Mensual)",
+        "$ 11.475",
+        "$ 11.515",
+        "$ 10.133",
+        "$ 9.907",
+        "$ 9.316"
+      ],
+      "data": [
+        {
+          "Costo por cabeza (Mensual)": "Costo Kilo Carne",
+          "$ 11.475": "$ 953",
+          "$ 11.515": "$ 1.004",
+          "$ 10.133": "$ 819",
+          "$ 9.907": "$ 875",
+          "$ 9.316": "$ 864"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "table_index_on_page": 1,
+      "title_candidate": "Tabla_5_1_1",
+      "header_row_detected": [
+        "Actual",
+        "Año 1",
+        "Año 2",
+        "Año 3",
+        "Año 4",
+        "Año 5"
+      ],
+      "data": [
+        {
+          "Actual": "$ 0\n$ 0\n$ 0\n$ 40.000\n$ 0\n-$ 40.000\n$ 40.000",
+          "Año 1": "$ 283.482\n$ 55.149\n$ 480\n$ 227.853\n$ 0\n$ 0\n$ 227.853\n$ 16.173\n$ 211.680\n$ 0\n$ 211.680\n$ 30.000\n$ 181.680\n$ 0\n$ 181.680\n$ 0\n$ 181.680\n$ 221.680",
+          "Año 2": "$ 270.575\n$ 55.757\n$ 480\n$ 214.338\n$ 0\n$ 0\n$ 214.338\n$ 12.768\n$ 201.569\n$ 0\n$ 201.569\n$ 30.000\n$ 171.569\n$ 228\n$ 171.341\n$ 116.160\n$ 55.181\n$ 276.861",
+          "Año 3": "$ 334.929\n$ 56.668\n$ 480\n$ 277.781\n$ 0\n$ 0\n$ 277.781\n$ 9.364\n$ 268.418\n$ 0\n$ 268.418\n$ 30.000\n$ 238.418\n$ 341\n$ 238.076\n$ 174.240\n$ 63.836\n$ 340.698",
+          "Año 4": "$ 321.661\n$ 58.127\n$ 480\n$ 263.054\n$ 0\n$ 0\n$ 263.054\n$ 5.959\n$ 257.095\n$ 0\n$ 257.095\n$ 30.000\n$ 227.095\n$ 547\n$ 226.548\n$ 154.880\n$ 71.668\n$ 412.366"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "table_index_on_page": 2,
+      "title_candidate": "VPN del proyecto con FLUJO DE CAJA LIBRE APALANCADO",
+      "header_row_detected": [
+        "VPN del proyecto con FLUJO DE CAJA LIBRE APALANCADO",
+        "$310.752,37"
+      ],
+      "data": [
+        {
+          "VPN del proyecto con FLUJO DE CAJA LIBRE APALANCADO": "MARGEN EBITDA PROMEDIO",
+          "$310.752,37": "60,28%"
+        },
+        {
+          "VPN del proyecto con FLUJO DE CAJA LIBRE APALANCADO": "MARGEN NETO PROMEDIO",
+          "$310.752,37": "55,91%"
+        },
+        {
+          "VPN del proyecto con FLUJO DE CAJA LIBRE APALANCADO": "MARGEN FLUJO DE CAJA APALANCADO\nPROMEDIO",
+          "$310.752,37": "30,20%"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "table_index_on_page": 1,
+      "title_candidate": "Valor Total del Proyecto 190.000\nValor del Crédito 150.000\nAporte de Recursos Propios 40.000\nPlazo (Meses) 60\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)",
+      "header_row_detected": [
+        "Valor Total del Proyecto 190.000\nValor del Crédito 150.000\nAporte de Recursos Propios 40.000\nPlazo (Meses) 60\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)",
+        "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nDTF 1,69%\nPuntos Adicionales (Spread) 9,5%\nInteres EA (IBR + 1,69 puntos) 11,67%\nTasas de Interés Semestral 5,67%"
+      ],
+      "data": [
+        {
+          "Valor Total del Proyecto 190.000\nValor del Crédito 150.000\nAporte de Recursos Propios 40.000\nPlazo (Meses) 60\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)": "PERIODO SALDO AMORTIZACIÓN INTERESES TOTAL",
+          "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nDTF 1,69%\nPuntos Adicionales (Spread) 9,5%\nInteres EA (IBR + 1,69 puntos) 11,67%\nTasas de Interés Semestral 5,67%": "PERIODO SALDO AMORTIZACIÓN INTERESES TOTAL"
+        },
+        {
+          "Valor Total del Proyecto 190.000\nValor del Crédito 150.000\nAporte de Recursos Propios 40.000\nPlazo (Meses) 60\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)": "0 150.000 - - 0\n1 150.000 - - 0\n2 150.000 - - 0\n3 150.000 - - 0\n4 150.000 - - 0\n5 150.000 - - 0\n6 150.000 1 5.000 8 .512 23.512\n7 135.000 - - 0\n8 135.000 - - 0\n9 135.000 - - 0\n10 135.000 - - 0\n11 135.000 - - 0\n12 135.000 1 5.000 7 .661 22.661",
+          "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nDTF 1,69%\nPuntos Adicionales (Spread) 9,5%\nInteres EA (IBR + 1,69 puntos) 11,67%\nTasas de Interés Semestral 5,67%": "13 120.000 - - 0\n14 120.000 - - 0\n15 120.000 - - 0\n16 120.000 - - 0\n17 120.000 - - 0\n18 120.000 1 5.000 6 .810 21.810\n19 105.000 - - 0\n20 105.000 - - 0\n21 105.000 - - 0\n22 105.000 - - 0\n23 105.000 - - 0\n24 105.000 1 5.000 5 .959 20.959"
+        },
+        {
+          "Valor Total del Proyecto 190.000\nValor del Crédito 150.000\nAporte de Recursos Propios 40.000\nPlazo (Meses) 60\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)": "Total año 1 30.000 16.173 46.173",
+          "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nDTF 1,69%\nPuntos Adicionales (Spread) 9,5%\nInteres EA (IBR + 1,69 puntos) 11,67%\nTasas de Interés Semestral 5,67%": "Total año 2 3 0.000 1 2.768 42.768"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "table_index_on_page": 5,
+      "title_candidate": "49 30.000 - - 0\n50 30.000 - - 0\n51 30.000 - - 0\n52 30.000 - - 0\n53 30.000 - - 0\n54 30.000 1 5.000 1 .702 16.702\n55 15.000 - - 0\n56 15.000 - - 0\n57 15.000 - - 0\n58 15.000 - - 0\n59 15.000 - - 0\n60 15.000 1 5.000 8 51 15.851",
+      "header_row_detected": [
+        "49 30.000 - - 0\n50 30.000 - - 0\n51 30.000 - - 0\n52 30.000 - - 0\n53 30.000 - - 0\n54 30.000 1 5.000 1 .702 16.702\n55 15.000 - - 0\n56 15.000 - - 0\n57 15.000 - - 0\n58 15.000 - - 0\n59 15.000 - - 0\n60 15.000 1 5.000 8 51 15.851",
+        "61 0 - - 0\n62 0 - - 0\n63 0 - - 0\n64 0 - - 0\n65 0 - - 0\n66 0 - - 0\n67 0 - - 0\n68 0 - - 0\n69 0 - - 0\n70 0 - - 0\n71 0 - - 0\n72 0 - - 0"
+      ],
+      "data": [
+        {
+          "49 30.000 - - 0\n50 30.000 - - 0\n51 30.000 - - 0\n52 30.000 - - 0\n53 30.000 - - 0\n54 30.000 1 5.000 1 .702 16.702\n55 15.000 - - 0\n56 15.000 - - 0\n57 15.000 - - 0\n58 15.000 - - 0\n59 15.000 - - 0\n60 15.000 1 5.000 8 51 15.851": "Total Año 5 3 0.000 2 .554 32.554",
+          "61 0 - - 0\n62 0 - - 0\n63 0 - - 0\n64 0 - - 0\n65 0 - - 0\n66 0 - - 0\n67 0 - - 0\n68 0 - - 0\n69 0 - - 0\n70 0 - - 0\n71 0 - - 0\n72 0 - - 0": "Total Año 6 - - 0"
+        },
+        {
+          "49 30.000 - - 0\n50 30.000 - - 0\n51 30.000 - - 0\n52 30.000 - - 0\n53 30.000 - - 0\n54 30.000 1 5.000 1 .702 16.702\n55 15.000 - - 0\n56 15.000 - - 0\n57 15.000 - - 0\n58 15.000 - - 0\n59 15.000 - - 0\n60 15.000 1 5.000 8 51 15.851": "CLIENTE:JOSE TABACO_150 MM_RETENCIÓN_2021"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "table_index_on_page": 1,
+      "title_candidate": "INDICADORES FINANCIEROS",
+      "header_row_detected": [
+        "VPN con FCL",
+        "$ 310.752.370"
+      ],
+      "data": []
+    },
+    {
+      "page": 8,
+      "table_index_on_page": 2,
+      "title_candidate": "INDICADORES FINANCIEROS",
+      "header_row_detected": [
+        "Margen Flujo de caja\napalancado",
+        "30,20%"
+      ],
+      "data": []
+    },
+    {
+      "page": 8,
+      "table_index_on_page": 3,
+      "title_candidate": "Escenarios Margen Flujo de caja\napalancado",
+      "header_row_detected": [
+        "Pesimista",
+        "Menor a 11,14%"
+      ],
+      "data": [
+        {
+          "Pesimista": "Esperado",
+          "Menor a 11,14%": "Entre el 11,14% y\n50%"
+        },
+        {
+          "Pesimista": "Optimista",
+          "Menor a 11,14%": "> al 50%"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "table_index_on_page": 4,
+      "title_candidate": "ESCENARIO",
+      "header_row_detected": [
+        "ESCENARIO",
+        "OPTIMISTA",
+        "ESPERADO",
+        "PESIMISTA"
+      ],
+      "data": [
+        {
+          "ESCENARIO": "DESCRIPCIÓN\nGANADERIA",
+          "OPTIMISTA": "El manejo técnico,\noperativo y\nadministrativo del\nhato ganadero esta\npor encima de los\nrangos de la\nactividad. Es analizar\nel incremento de\ningresos y reducción\nde los gastos",
+          "ESPERADO": "El manejo técnico, operativo y\nadministrativo del hato\nganadero es el esperado, se\nencuentra dentro de los\nrangos productivos de la\nactividad.",
+          "PESIMISTA": "El manejo técnico, operativo y\nadministrativo del hato\nganadero esta por debajo de\nlos rangos esperados de la\nactividad."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "table_index_on_page": 1,
+      "title_candidate": "PARÁMETROS",
+      "header_row_detected": [
+        "PARÁMETROS",
+        "PROMEDIO",
+        "CLIENTE",
+        "CRÍTERIO"
+      ],
+      "data": [
+        {
+          "PARÁMETROS": "Dias Abiertos (Dias)",
+          "PROMEDIO": "134 - 263 días",
+          "CLIENTE": "247 Días",
+          "CRÍTERIO": "Parámetro productivo dentro de los\nrangos por el sistema productivo, es\nimportante contar con un manejo de\nanimales adaptados, periodo de\npresenciadelterneroyamantamiento,\nsuministro de alimentación adecuada\nen cantidad y calidad, relación vaca\n/toro eficiente y condiciones\nambientales, geneticas y sanitarias\nfavorables."
+        },
+        {
+          "PARÁMETROS": "Intervalo Entre Partos\n(Dias)",
+          "PROMEDIO": "424 - 553 días",
+          "CLIENTE": "537 Días"
+        },
+        {
+          "PARÁMETROS": "Natalidad (%)",
+          "PROMEDIO": "66% - 86%",
+          "CLIENTE": "68%"
+        },
+        {
+          "PARÁMETROS": "Lactancia (Dias)",
+          "PROMEDIO": "240 - 270 días",
+          "CLIENTE": "120",
+          "CRÍTERIO": "Escenario OPTIMISTA"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "table_index_on_page": 2,
+      "title_candidate": "Capacidad de carga\nHA",
+      "header_row_detected": [
+        "Capacidad de carga\nHA",
+        "1 - 3 UGG",
+        "2,31 UGG",
+        "Escenario ESPERADO"
+      ],
+      "data": []
+    },
+    {
+      "page": 9,
+      "table_index_on_page": 4,
+      "title_candidate": "Tabla_9_4_1",
+      "header_row_detected": [
+        "5%",
+        "5%",
+        "5%",
+        "5%",
+        "5%"
+      ],
+      "data": [
+        {
+          "5%": "48%"
+        },
+        {
+          "5%": "39%"
+        },
+        {
+          "5%": "4%"
+        },
+        {
+          "5%": "2%"
+        },
+        {
+          "5%": "0%"
+        },
+        {
+          "5%": "1%"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "table_index_on_page": 1,
+      "title_candidate": "Costo Kilo Carne",
+      "header_row_detected": [
+        "Costo Kilo Carne",
+        "Este costo unitario de la carne se obtiene de dividir los costos totales\nde producción con el número de kilos de carne producidos promedio\nen el año."
+      ],
+      "data": [
+        {
+          "Costo Kilo Carne": "$ 903"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "table_index_on_page": 2,
+      "title_candidate": "Costos de la\ncabeza (mensual)",
+      "header_row_detected": [
+        "Costos de la\ncabeza (mensual)",
+        "Este costos unitario seobtiene dedividir los costos totales mensuales\ncon el número de animal del hato."
+      ],
+      "data": [
+        {
+          "Costos de la\ncabeza (mensual)": "$ 10.469"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "table_index_on_page": 3,
+      "title_candidate": "Precio del kilo de\ncarne",
+      "header_row_detected": [
+        "Precio del kilo de\ncarne",
+        "Valor del costo del\nkilo de carne",
+        "La relación del precio de venta del kilo de carne\nversus el costo de producción del kilo de carne\ngeneran una diferencia de $ 3.996,9"
+      ],
+      "data": [
+        {
+          "Precio del kilo de\ncarne": "$ 4.900",
+          "Valor del costo del\nkilo de carne": "$ 903"
+        }
+      ]
+    }
+  ]
+}

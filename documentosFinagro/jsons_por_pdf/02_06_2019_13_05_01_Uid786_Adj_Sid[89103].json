@@ -1,0 +1,751 @@
+{
+  "file_name": "02_06_2019_13_05_01_Uid786_Adj_Sid[89103].pdf",
+  "tables": [
+    {
+      "page": 1,
+      "table_index_on_page": 1,
+      "title_candidate": "",
+      "header_row_detected": [
+        "CULTIVO",
+        "ACTUAL\nHAS",
+        "NUEVO\nHAS",
+        "FECHA\nSIEMBRA",
+        "PRODUCCION (Periodos semestrales)",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "columna_11",
+        "columna_12",
+        "columna_13"
+      ],
+      "data": [
+        {
+          "PRODUCCION (Periodos semestrales)": "1",
+          "columna_6": "2",
+          "columna_7": "3",
+          "columna_8": "4",
+          "columna_9": "5",
+          "columna_10": "6",
+          "columna_11": "7"
+        },
+        {
+          "CULTIVO": "PAPA ACTUAL",
+          "ACTUAL\nHAS": "5,0",
+          "FECHA\nSIEMBRA": "2019",
+          "PRODUCCION (Periodos semestrales)": "3.000",
+          "columna_6": "3.000"
+        },
+        {
+          "CULTIVO": "PAPA PROGRAMA",
+          "NUEVO\nHAS": "10,0",
+          "FECHA\nSIEMBRA": "2019",
+          "PRODUCCION (Periodos semestrales)": "6.000",
+          "columna_6": "6.000"
+        },
+        {
+          "FECHA\nSIEMBRA": "ACTUAL",
+          "PRODUCCION (Periodos semestrales)": "1",
+          "columna_6": "2",
+          "columna_7": "3",
+          "columna_8": "4",
+          "columna_9": "5",
+          "columna_11": "7"
+        },
+        {
+          "CULTIVO": "COMPRA VACAS Y/O NOVILLAS VIENTRE"
+        },
+        {
+          "CULTIVO": "NOVILLAS VIENTRE"
+        },
+        {
+          "CULTIVO": "VACAS ADULTAS"
+        },
+        {
+          "CULTIVO": "TOTAL VIENTRES (1+2+3)"
+        },
+        {
+          "CULTIVO": "MORTALIDAD ADULTOS ( 3%)"
+        },
+        {
+          "CULTIVO": "MUERTES ADULTOS (No) (4X5)"
+        },
+        {
+          "CULTIVO": "SELECCIÓN VACAS (%)"
+        },
+        {
+          "CULTIVO": "VACAS DE DESECHO (No) (4X7)"
+        },
+        {
+          "CULTIVO": "TOTAL VACAS PARA CRIA (4-6-8)"
+        },
+        {
+          "CULTIVO": "NATALIDAD (%)"
+        },
+        {
+          "CULTIVO": "TOTAL NACIMIENTOS (9X10)"
+        },
+        {
+          "CULTIVO": "MORTALIDAD TERNEROS ( %)"
+        },
+        {
+          "CULTIVO": "MUERTES TERNEROS (No) (11X12)"
+        },
+        {
+          "CULTIVO": "TOTAL TERNEROS 0 - 1 AÑO (11-13)"
+        },
+        {
+          "CULTIVO": "MACHOS 0-1 AÑO"
+        },
+        {
+          "CULTIVO": "DESECHO MACHOS 0 - 1 AÑO (%)"
+        },
+        {
+          "CULTIVO": "MACHOS DESECHO 0 - 1 AÑO (No) - VENTA"
+        },
+        {
+          "CULTIVO": "TOTAL MACHOS 0 - 1 AÑO (No) (15-17)"
+        },
+        {
+          "CULTIVO": "HEMBRAS 0-1 AÑO"
+        },
+        {
+          "CULTIVO": "DESECHO HEMBRAS 0 - 1 AÑO (%)"
+        },
+        {
+          "CULTIVO": "HEMBRAS DESECHO 0 - 1 AÑO (No) - VENTA"
+        },
+        {
+          "CULTIVO": "TOTAL HEMBRAS 0 - 1 AÑO (No) (19-21)"
+        },
+        {
+          "CULTIVO": "MACHOS 1 - 2 AÑOS"
+        },
+        {
+          "CULTIVO": "DESECHO MACHOS 1 - 2 AÑOS (%)"
+        },
+        {
+          "CULTIVO": "MACHOS DESECHO 1 - 2 AÑOS (No) - VENTA"
+        },
+        {
+          "CULTIVO": "COMPRA MACHOS 1 - 2 AÑOS"
+        },
+        {
+          "CULTIVO": "TOTAL MACHOS 1 - 2 AÑOS (23-25+26)"
+        },
+        {
+          "CULTIVO": "HEMBRAS 1 - 2 AÑOS"
+        },
+        {
+          "CULTIVO": "DESECHO HEMBRAS 1 - 2 AÑOS (%)"
+        },
+        {
+          "CULTIVO": "HEMBRAS DESECHO 1 - 2 AÑOS (No) - VENTA"
+        },
+        {
+          "CULTIVO": "TOTAL HEMBRAS 1 -2 AÑOS (28-30)"
+        },
+        {
+          "CULTIVO": "MACHOS CEBA 2-3 AÑOS"
+        },
+        {
+          "CULTIVO": "COMPRA MACHOS CEBA 2-3 AÑOS"
+        },
+        {
+          "CULTIVO": "TOTAL MACHOS CEBA 2-3 AÑOS (VENTA)"
+        },
+        {
+          "CULTIVO": "HEMBRAS 2 - 3 AÑOS"
+        },
+        {
+          "CULTIVO": "DESECHO HEMBRAS 2 - 3 AÑOS (%)"
+        },
+        {
+          "CULTIVO": "HEMBRAS DESECHO 2 - 3 AÑOS (No) - VENTA"
+        },
+        {
+          "CULTIVO": "TOTAL HEMBRAS 2 - 3 AÑOS (35-37)"
+        },
+        {
+          "CULTIVO": "TOROS Y TORETES"
+        },
+        {
+          "CULTIVO": "TOROS DE DESECHO (No)"
+        },
+        {
+          "CULTIVO": "COMPRA DE TOROS Y/O TORETES"
+        },
+        {
+          "CULTIVO": "TOTAL TOROS Y/O TORETES"
+        },
+        {
+          "CULTIVO": "TOTAL GANADO"
+        },
+        {
+          "CULTIVO": "LITROS DE LECHE DIARIOS POR VACA"
+        },
+        {
+          "CULTIVO": "No. DIAS POR LACTANCIA"
+        },
+        {
+          "CULTIVO": "TOTAL LECHE PRODUCIDA EN EL AÑO"
+        },
+        {
+          "CULTIVO": "HECTÁREAS EN PASTOS"
+        },
+        {
+          "CULTIVO": "U.G.G./HA"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "table_index_on_page": 1,
+      "title_candidate": "",
+      "header_row_detected": [
+        "A",
+        "COSTOS DE PRODUCCIÓN",
+        "columna_3",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "columna_12"
+      ],
+      "data": [
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS DIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "a. Agrícola y Forestal papa programa"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos: Semilla, fertilizantes, etc",
+          "1": "90.000",
+          "2": "90.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mecanización (Labores culturales para preparar el terreno)",
+          "1": "12.500",
+          "2": "12.500"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de obra",
+          "1": "12.500",
+          "2": "12.500"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Recolección y Cosecha",
+          "1": "10.000",
+          "2": "10.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros (riego, entre otros)",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL a",
+          "1": "125.000",
+          "2": "125.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "a. Agrícola y Forestal papa actual"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos: Semilla, fertilizantes, etc",
+          "1": "46.000",
+          "2": "46.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mecanización (Labores culturales para preparar el terreno)",
+          "1": "7.500",
+          "2": "7.500"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Recolección y Cosecha",
+          "1": "9.000",
+          "2": "9.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL b",
+          "1": "62.500",
+          "2": "62.500",
+          "3": "0"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "c. Comercializacion y servicios de apoyo"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Compra de materia prima y/o inventario"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de obra"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Transporte"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL c",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTOS DIRECTOS (a+b+c)",
+          "1": "187.500",
+          "2": "187.500"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS INDIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Arrendamiento"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Administración"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTOS INDIRECTOS",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTO DE PRODUCCIÓN (Directos+Indirectos)",
+          "1": "187.500",
+          "2": "187.500"
+        },
+        {
+          "A": "B.",
+          "COSTOS DE PRODUCCIÓN": "PLAN DE AMORTIZACION",
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7",
+          "8": "8"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "FECHA PAGO"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "VLR DESEMBOLSO",
+          "1": "100.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SALDO INICIAL",
+          "1": "100.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "AMORTIZACION A CAPITAL",
+          "1": "50.000",
+          "2": "50.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "PAGO DE INTERESES",
+          "1": "9.000",
+          "2": "4.500"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SALDO FINAL",
+          "1": "50.000",
+          "2": "0"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 1,
+      "title_candidate": "",
+      "header_row_detected": [
+        "A",
+        "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "columna_11",
+        "columna_12",
+        "columna_13",
+        "columna_14"
+      ],
+      "data": [
+        {
+          "A": "PERIODOS\nProducto Tipo Producto Unidad Vr Unitario 1 2 3 4 5 6 7 8"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Producto",
+          "columna_3": "Tipo Producto",
+          "columna_4": "Unidad",
+          "columna_5": "Vr Unitario",
+          "columna_7": "1",
+          "columna_8": "2",
+          "columna_9": "3",
+          "columna_10": "4",
+          "columna_11": "5",
+          "columna_12": "6",
+          "columna_13": "7"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "1",
+          "columna_3": "PAPA\nACTUAL",
+          "columna_4": "BULTO",
+          "columna_5": "35,000",
+          "columna_6": "No",
+          "columna_7": "3.000",
+          "columna_8": "3.000"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "105.000",
+          "columna_8": "105.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "2",
+          "columna_3": "PAPA\nPROGRAMA",
+          "columna_4": "BULTO",
+          "columna_5": "35,0000",
+          "columna_6": "No",
+          "columna_7": "6.000",
+          "columna_8": "6.000"
+        },
+        {
+          "columna_6": "Valor",
+          "columna_7": "210.000",
+          "columna_8": "210.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "3",
+          "columna_6": "No"
+        },
+        {
+          "columna_6": "Valor"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "4",
+          "columna_6": "No"
+        },
+        {
+          "columna_6": "Valor"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "5",
+          "columna_6": "No"
+        },
+        {
+          "columna_6": "Valor"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "6",
+          "columna_6": "No"
+        },
+        {
+          "columna_6": "Valor"
+        },
+        {
+          "A": "TOTAL INGRESOS (SUMA 1+2+3+4+5) 315.000 315.000",
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL INGRESOS (SUMA 1+2+3+4+5)",
+          "columna_7": "315.000",
+          "columna_8": "315.000"
+        },
+        {
+          "A": "B",
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "ESTADO DE INGRESOS Y EGRESOS",
+          "columna_7": "PERIODOS"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "INGRESOS",
+          "columna_7": "1",
+          "columna_8": "2",
+          "columna_9": "3",
+          "columna_10": "4",
+          "columna_11": "5",
+          "columna_12": "6",
+          "columna_13": "7"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Ingresos generados por actividades agropecuarias/agroindustriales",
+          "columna_7": "315.000",
+          "columna_8": "315.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Valor del presente crédito",
+          "columna_7": "100.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Aportes con recursos propios al proyecto",
+          "columna_7": "25.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Otros ingresos"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL INGRESOS",
+          "columna_7": "440.000",
+          "columna_8": "315.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "EGRESOS"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Valor de la inversión + costos de producción",
+          "columna_7": "312.500",
+          "columna_8": "187.500"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Amortización a capital del presente crédito",
+          "columna_7": "50.000",
+          "columna_8": "50.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Pago de Intereses del presente crédito",
+          "columna_7": "9.000",
+          "columna_8": "4.500"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Otros egresos incluidos otros créditos (intereses y capital)"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL EGRESOS",
+          "columna_7": "371.500",
+          "columna_8": "242.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "EXCEDENTE (DEFICIT)",
+          "columna_7": "68.500",
+          "columna_8": "73.000"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 1,
+      "title_candidate": "Tabla_4_1_1",
+      "header_row_detected": [
+        "Unida.",
+        "Vr Unit.",
+        "Vr Total",
+        "Partici."
+      ],
+      "data": [
+        {
+          "Vr Unit.": "$",
+          "Vr Total": "$"
+        },
+        {
+          "Unida.": "25",
+          "Vr Unit.": "80.000",
+          "Vr Total": "2.000.000"
+        },
+        {
+          "Unida.": "20",
+          "Vr Unit.": "95.000",
+          "Vr Total": "1.900.000"
+        },
+        {
+          "Unida.": "1.000",
+          "Vr Unit.": "450",
+          "Vr Total": "450.000"
+        },
+        {
+          "Unida.": "10",
+          "Vr Unit.": "95.000",
+          "Vr Total": "950.000"
+        },
+        {
+          "Vr Total": "5.300.000"
+        },
+        {
+          "Unida.": "4",
+          "Vr Unit.": "125.000",
+          "Vr Total": "500.000"
+        },
+        {
+          "Unida.": "3",
+          "Vr Unit.": "95.000",
+          "Vr Total": "285.000"
+        },
+        {
+          "Vr Total": "785.000"
+        },
+        {
+          "Unida.": "3",
+          "Vr Unit.": "60.000",
+          "Vr Total": "180.000"
+        },
+        {
+          "Unida.": "3",
+          "Vr Unit.": "50.000",
+          "Vr Total": "150.000"
+        },
+        {
+          "Unida.": "8",
+          "Vr Unit.": "60.000",
+          "Vr Total": "480.000"
+        },
+        {
+          "Vr Total": "810.000"
+        },
+        {
+          "Unida.": "300",
+          "Vr Unit.": "3.000",
+          "Vr Total": "900.000"
+        },
+        {
+          "Vr Total": "7.795.000"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 2,
+      "title_candidate": "1.2 MAQUINARIA Y FUERZA DE TRACCION ANIMAL Preparación de suelo con tractor, arada 4 horas,\nrotavitor 5 horas, total horas de máquina",
+      "header_row_detected": [
+        "8",
+        "150.000",
+        "1.200.000",
+        "columna_4"
+      ],
+      "data": [
+        {
+          "8": "4",
+          "150.000": "60.000",
+          "1.200.000": "240.000"
+        },
+        {
+          "1.200.000": "1.440.000"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "table_index_on_page": 1,
+      "title_candidate": "Aplicación de abono fosfórico o cal dolomita",
+      "header_row_detected": [
+        "Aplicación de abono fosfórico o cal dolomita",
+        "5",
+        "25.000",
+        "125.000",
+        "columna_5"
+      ],
+      "data": [
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Regada de semilla, aplicacióno fertilizante y tap",
+          "5": "8",
+          "25.000": "25.000",
+          "125.000": "200.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Aplicacion de pesticidas",
+          "5": "10",
+          "25.000": "25.000",
+          "125.000": "250.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Desyerbe",
+          "5": "10",
+          "25.000": "25.000",
+          "125.000": "250.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Aporque",
+          "5": "14",
+          "25.000": "25.000",
+          "125.000": "350.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Acarreo de insumos",
+          "5": "3",
+          "25.000": "25.000",
+          "125.000": "75.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Cosecha, recolección, clasificación, empaque,",
+          "25.000": "25.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "y descargue en jornales",
+          "5": "42",
+          "25.000": "25.000",
+          "125.000": "1.050.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "SUBTOTAL MANO DE OBRA",
+          "125.000": "2.300.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "1.4 TRANSPORTE"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Transporte insumos y otros",
+          "25.000": "681.000",
+          "125.000": "681.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Transporte papa al mercado promedio por carga",
+          "5": "0",
+          "25.000": "0",
+          "125.000": "0"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "SUBTOTAL TRANSPORTE",
+          "125.000": "681.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "TOTAL COSTOS DIRECTOS",
+          "125.000": "12.216.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "COSTOS INDIRECTOS"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Arrendamiento por cosecha/ha",
+          "5": "0",
+          "125.000": "0"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Depresicación maquinaria y herramientas",
+          "5": "0",
+          "125.000": "0"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Imprevistos 2% costos directos"
+        },
+        {
+          "125.000": "284.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "Administración 5% sobre costos directos",
+          "125.000": "0"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "TOTAL COSTOS INDIRECTOS",
+          "125.000": "284.000"
+        },
+        {
+          "Aplicación de abono fosfórico o cal dolomita": "TOTAL COSTOS POR HECTAREA",
+          "125.000": "12.500.000"
+        }
+      ]
+    }
+  ]
+}

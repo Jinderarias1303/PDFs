@@ -1,0 +1,477 @@
+{
+  "file_name": "24_02_2021_22_44_22_Uid826_Adj_Sid[110514].pdf",
+  "tables": [
+    {
+      "page": 1,
+      "table_index_on_page": 2,
+      "title_candidate": "",
+      "header_row_detected": [
+        "A",
+        "COSTOS DE PRODUCCIÓN",
+        "columna_3",
+        "columna_4",
+        "columna_5"
+      ],
+      "data": [
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS DIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "a. Agrícola y Forestal",
+          "columna_3": "Año 1",
+          "columna_4": "Año 2"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos: Semilla, fertilizantes, etc"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mecanización (Labores culturales para preparar el terreno)"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Manejo sanitario"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Nutrición vegetal"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de obra"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Recolección y Cosecha"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros (riego, entre otros)"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL a",
+          "columna_3": "$ -",
+          "columna_4": "$ -"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "b. Pecuario y Pesquero"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Insumos y suplementos"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mano de Obra"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Mantenimiento de praderas"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL b",
+          "columna_3": "$ -",
+          "columna_4": "$ -"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "c. Comercializacion y servicios de apoyo"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Inversión en activos fijos",
+          "columna_3": "$ 100.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Costos de producción",
+          "columna_3": "$ 457.654",
+          "columna_4": "$ 462.230"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Gastos adiministrativos y de ventas",
+          "columna_3": "$ 3 4.313",
+          "columna_4": "$ 3 4.656"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros",
+          "columna_3": "$ -",
+          "columna_4": "$ -"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SUB TOTAL c",
+          "columna_3": "$ 5 91.967",
+          "columna_4": "$ 4 96.887"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTOS DIRECTOS (a+b+c)",
+          "columna_3": "$ 5 91.967",
+          "columna_4": "$ 4 96.887"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "COSTOS INDIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Arrendamiento"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Administración"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "Otros (imprevistos, polizas, etc)"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTOS INDIRECTOS",
+          "columna_3": "$ -",
+          "columna_4": "$ -"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "TOTAL COSTO DE PRODUCCIÓN (Directos+Indirectos)",
+          "columna_3": "$ 5 91.967",
+          "columna_4": "$ 4 96.887"
+        },
+        {
+          "A": "B. PLAN DE AMORTIZACION Año 1 Año 2 Año 3"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "PLAN DE AMORTIZACION",
+          "columna_3": "Año 1",
+          "columna_4": "Año 2"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "FECHA PAGO"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "VLR DESEMBOLSO",
+          "columna_3": "$ 1 00.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SALDO INICIAL",
+          "columna_3": "$ 1 00.000"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "AMORTIZACION A CAPITAL",
+          "columna_3": "$ 3 3.333",
+          "columna_4": "$ 3 3.333"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "PAGO DE INTERESES",
+          "columna_3": "$ 8 .088",
+          "columna_4": "$ 5 .147"
+        },
+        {
+          "COSTOS DE PRODUCCIÓN": "SALDO FINAL",
+          "columna_3": "$ 6 6.667",
+          "columna_4": "$ 3 3.333"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "table_index_on_page": 1,
+      "title_candidate": "",
+      "header_row_detected": [
+        "A",
+        "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8"
+      ],
+      "data": [
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "PERIODOS"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Producto",
+          "columna_3": "Tipo Producto",
+          "columna_4": "Unidad",
+          "columna_5": "Vr Unitario",
+          "columna_6": "Año 1",
+          "columna_7": "Año 2"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "1",
+          "columna_3": "Ventas generales",
+          "columna_4": "Pesos",
+          "columna_5": "Varios",
+          "columna_6": "$ 6 22.532",
+          "columna_7": "$ 6 34.983"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL INGRESOS",
+          "columna_6": "$ 622.532",
+          "columna_7": "$ 634.983"
+        },
+        {
+          "A": "B",
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "ESTADO DE INGRESOS Y EGRESOS"
+        },
+        {
+          "A": "INGRESOS"
+        },
+        {
+          "columna_6": "Año 1",
+          "columna_7": "Año 2"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Ingresos generados por actividades agropecuarias/agroindustriales",
+          "columna_6": "$ 6 22.532",
+          "columna_7": "$ 6 34.983"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Valor del presente crédito",
+          "columna_6": "$ 1 00.000"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Aportes con recursos propios al proyecto",
+          "columna_6": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Total Otros Ingresos",
+          "columna_6": "$ -",
+          "columna_7": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL INGRESOS",
+          "columna_6": "$ 7 22.532",
+          "columna_7": "$ 6 34.983"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "EGRESOS"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Valor de la inversión + costos de producción",
+          "columna_6": "$ 5 91.967",
+          "columna_7": "$ 4 96.887"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Amortización a capital del presente crédito",
+          "columna_6": "$ 3 3.333",
+          "columna_7": "$ 3 3.333"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Pago de Intereses del presente crédito",
+          "columna_6": "$ 8 .088",
+          "columna_7": "$ 5 .147"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Total Otros Egresos",
+          "columna_6": "$ -",
+          "columna_7": "$ -"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL EGRESOS",
+          "columna_6": "$ 6 33.388",
+          "columna_7": "$ 5 35.367"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "EXCEDENTE (DEFICIT)",
+          "columna_6": "$ 8 9.144",
+          "columna_7": "$ 9 9.616"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "EXCEDENTE (DEFICIT) ACUMULADO",
+          "columna_6": "$ 8 9.144",
+          "columna_7": "$ 1 88.759"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 1,
+      "title_candidate": "Año de los estados financieros",
+      "header_row_detected": [
+        "Año de los estados financieros",
+        "2020"
+      ],
+      "data": [
+        {
+          "Año de los estados financieros": "Porcentaje de impuestos",
+          "2020": "0,0%"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 2,
+      "title_candidate": "ITEMS",
+      "header_row_detected": [
+        "ITEMS",
+        "Año 2018",
+        "Año 2019",
+        "ACTUAL (2020)",
+        "Variación porcentual\n2018 - 2019",
+        "Variación porcentual 2019 -\n2020",
+        "Proyección\nAño 2021 Año 2022 Año 2023"
+      ],
+      "data": [
+        {
+          "Año 2018": "$ 4 67.800 $ 5 39.800 $ 604.400",
+          "Variación porcentual\n2018 - 2019": "15,39%\n15,97%\n13,75%\n8,64%\n0,00%\n15,40%\n0,00%\n0,00%\n0,00%\n9,72%\n0,00%\n9,72%",
+          "Variación porcentual 2019 -\n2020": "11,97%\n12,87%\n9,35%\n5,17%\n0,00%\n10,62%\n0,00%\n0,00%\n69,60%\n7,56%\n0,00%\n7,56%"
+        },
+        {
+          "Año 2018": "$ 3 46.172 $ 4 01.452 $ 453.123"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 6,
+      "title_candidate": "Tabla_3_6_1",
+      "header_row_detected": [
+        "Año 2018",
+        "Año 2019",
+        "ACTUAL (2020)"
+      ],
+      "data": [
+        {
+          "Año 2018": "26,00%",
+          "Año 2019": "25,63%"
+        },
+        {
+          "Año 2018": "19,64%",
+          "Año 2019": "19,65%"
+        },
+        {
+          "Año 2018": "19,64%",
+          "Año 2019": "18,68%"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 7,
+      "title_candidate": "Tabla_3_7_1",
+      "header_row_detected": [
+        "Año 2021",
+        "Año 2022",
+        "Año 2023"
+      ],
+      "data": [
+        {
+          "Año 2021": "26,49%",
+          "Año 2022": "27,21%"
+        },
+        {
+          "Año 2021": "20,97%",
+          "Año 2022": "21,75%"
+        },
+        {
+          "Año 2021": "19,67%",
+          "Año 2022": "20,94%"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 8,
+      "title_candidate": "COBERTURA DE INTERESES",
+      "header_row_detected": [
+        "COBERTURA DE INTERESES",
+        "0,0",
+        "20,3",
+        "13,2"
+      ],
+      "data": []
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 9,
+      "title_candidate": "COBERTURA DE INTERESES",
+      "header_row_detected": [
+        "COBERTURA DE INTERESES",
+        "16,1",
+        "26,8",
+        "66,1"
+      ],
+      "data": [
+        {
+          "COBERTURA DE INTERESES": "COBERTURA DE SERVICIO A\nLA DEUDA",
+          "16,1": "3,2",
+          "26,8": "3,6",
+          "66,1": "4,1"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 1,
+      "title_candidate": "Valor Total del Proyecto 1 00.000\nValor del Crédito $100.000\nAporte de Recursos Propios 0\nPlazo (Meses) 36\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)",
+      "header_row_detected": [
+        "Valor Total del Proyecto 1 00.000\nValor del Crédito $100.000\nAporte de Recursos Propios 0\nPlazo (Meses) 36\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)",
+        "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nTasa de interes 2,0%\nPuntos Adicionales (Spread) 6,7%\nInteres EA (IBR + 2 puntos) 9,02%\nTasas de Interés Semestral 4,41%"
+      ],
+      "data": [
+        {
+          "Valor Total del Proyecto 1 00.000\nValor del Crédito $100.000\nAporte de Recursos Propios 0\nPlazo (Meses) 36\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)": "PERIODO SALDO AMORTIZACIÓN INTERESES TOTAL",
+          "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nTasa de interes 2,0%\nPuntos Adicionales (Spread) 6,7%\nInteres EA (IBR + 2 puntos) 9,02%\nTasas de Interés Semestral 4,41%": "PERIODO SALDO AMORTIZACIÓN INTERESES TOTAL"
+        },
+        {
+          "Valor Total del Proyecto 1 00.000\nValor del Crédito $100.000\nAporte de Recursos Propios 0\nPlazo (Meses) 36\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)": "0 100.000 - - 0\n1 100.000 - - 0\n2 100.000 - - 0\n3 100.000 - - 0\n4 100.000 - - 0\n5 100.000 - - 0\n6 100.000 1 6.667 4 .412 21.078\n7 83.333 - - 0\n8 83.333 - - 0\n9 83.333 - - 0\n10 83.333 - - 0\n11 83.333 - - 0\n12 83.333 1 6.667 3 .676 20.343",
+          "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nTasa de interes 2,0%\nPuntos Adicionales (Spread) 6,7%\nInteres EA (IBR + 2 puntos) 9,02%\nTasas de Interés Semestral 4,41%": "13 66.667 - - 0\n14 66.667 - - 0\n15 66.667 - - 0\n16 66.667 - - 0\n17 66.667 - - 0\n18 66.667 1 6.667 2 .941 19.608\n19 50.000 - - 0\n20 50.000 - - 0\n21 50.000 - - 0\n22 50.000 - - 0\n23 50.000 - - 0\n24 50.000 1 6.667 2 .206 18.873"
+        },
+        {
+          "Valor Total del Proyecto 1 00.000\nValor del Crédito $100.000\nAporte de Recursos Propios 0\nPlazo (Meses) 36\nPeríodo de Gracia en Meses 0\nCuota fija NO\nValor de Cuota Fija Mensual $ 0\n(MILES)": "Total año 1 33.333 8.088 41.422",
+          "Periodicidad del Capital Semestral\nPeriodicidad de los Intereses Semestral\nTasa de interes 2,0%\nPuntos Adicionales (Spread) 6,7%\nInteres EA (IBR + 2 puntos) 9,02%\nTasas de Interés Semestral 4,41%": "Total año 2 3 3.333 5 .147 38.480"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 3,
+      "title_candidate": "25 33.333 - - 0\n26 33.333 - - 0\n27 33.333 - - 0\n28 33.333 - - 0\n29 33.333 - - 0\n30 33.333 1 6.667 1 .471 18.137\n31 16.667 - - 0\n32 16.667 - - 0\n33 16.667 - - 0\n34 16.667 - - 0\n35 16.667 - - 0\n36 16.667 1 6.667 7 35 17.402",
+      "header_row_detected": [
+        "25 33.333 - - 0\n26 33.333 - - 0\n27 33.333 - - 0\n28 33.333 - - 0\n29 33.333 - - 0\n30 33.333 1 6.667 1 .471 18.137\n31 16.667 - - 0\n32 16.667 - - 0\n33 16.667 - - 0\n34 16.667 - - 0\n35 16.667 - - 0\n36 16.667 1 6.667 7 35 17.402",
+        "37 0 - - 0\n38 0 - - 0\n39 0 - - 0\n40 0 - - 0\n41 0 - - 0\n42 0 - - 0\n43 0 - - 0\n44 0 - - 0\n45 0 - - 0\n46 0 - - 0\n47 0 - - 0\n48 0 - - 0"
+      ],
+      "data": [
+        {
+          "25 33.333 - - 0\n26 33.333 - - 0\n27 33.333 - - 0\n28 33.333 - - 0\n29 33.333 - - 0\n30 33.333 1 6.667 1 .471 18.137\n31 16.667 - - 0\n32 16.667 - - 0\n33 16.667 - - 0\n34 16.667 - - 0\n35 16.667 - - 0\n36 16.667 1 6.667 7 35 17.402": "Total año 3 3 3.333 2 .206 35.539",
+          "37 0 - - 0\n38 0 - - 0\n39 0 - - 0\n40 0 - - 0\n41 0 - - 0\n42 0 - - 0\n43 0 - - 0\n44 0 - - 0\n45 0 - - 0\n46 0 - - 0\n47 0 - - 0\n48 0 - - 0": "Total año 4 - - 0"
+        },
+        {
+          "25 33.333 - - 0\n26 33.333 - - 0\n27 33.333 - - 0\n28 33.333 - - 0\n29 33.333 - - 0\n30 33.333 1 6.667 1 .471 18.137\n31 16.667 - - 0\n32 16.667 - - 0\n33 16.667 - - 0\n34 16.667 - - 0\n35 16.667 - - 0\n36 16.667 1 6.667 7 35 17.402": "CLIENTE:LUIS MIGUEL LOPEZ MARTINEZ CC 3940217"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "table_index_on_page": 2,
+      "title_candidate": "Tabla_5_2_1",
+      "header_row_detected": [
+        "Año 2021",
+        "Año 2022",
+        "Año 2023"
+      ],
+      "data": [
+        {
+          "Año 2021": "26,49%",
+          "Año 2022": "27,21%"
+        },
+        {
+          "Año 2021": "20,97%",
+          "Año 2022": "21,75%"
+        },
+        {
+          "Año 2021": "19,67%",
+          "Año 2022": "20,94%"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "table_index_on_page": 2,
+      "title_candidate": "Tabla_6_2_1",
+      "header_row_detected": [
+        "Año 2021",
+        "Año 2022",
+        "Año 2023"
+      ],
+      "data": [
+        {
+          "Año 2021": "16",
+          "Año 2022": "27"
+        },
+        {
+          "Año 2021": "03",
+          "Año 2022": "04"
+        }
+      ]
+    }
+  ]
+}

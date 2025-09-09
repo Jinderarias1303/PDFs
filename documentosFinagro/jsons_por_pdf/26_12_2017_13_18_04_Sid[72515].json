@@ -1,0 +1,1543 @@
+{
+  "file_name": "26_12_2017_13_18_04_Sid[72515].pdf",
+  "tables": [
+    {
+      "page": 1,
+      "table_index_on_page": 1,
+      "title_candidate": "B. INFORMACIÓN PECUARIA\nB.1 BOVINOS GANADO COMERCIAL TIPO LECHE",
+      "header_row_detected": [
+        "PROYECCIÓN DE EXISTENCIAS",
+        "columna_2",
+        "columna_3",
+        "columna_4",
+        "ACTUAL",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "data": [
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "1",
+          "columna_2": "COMPRA VACAS Y/O NOVILLAS VIENTRE",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "2",
+          "columna_2": "NOVILLAS VIENTRE",
+          "ACTUAL": "90",
+          "1": "5",
+          "2": "5"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "3",
+          "columna_2": "VACAS ADULTAS",
+          "ACTUAL": "40",
+          "1": "130",
+          "2": "123"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "4",
+          "columna_2": "TOTAL VIENTRES (1+2+3)",
+          "ACTUAL": "130",
+          "1": "135",
+          "2": "128"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "5",
+          "columna_2": "MORTALIDAD ADULTOS (2%)",
+          "1": "2%",
+          "2": "2%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "6",
+          "columna_2": "MUERTES ADULTOS (No.) (4X5)",
+          "ACTUAL": "0",
+          "1": "3",
+          "2": "3"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "7",
+          "columna_2": "SELECCIÓN VACAS (%)",
+          "1": "7%",
+          "2": "8%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "8",
+          "columna_2": "VACAS DE DESECHO (No)(4X7)",
+          "ACTUAL": "0",
+          "1": "9",
+          "2": "9"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "9",
+          "columna_2": "TOTAL VACAS PARA CRÍA (4-6-8)",
+          "ACTUAL": "130",
+          "1": "123",
+          "2": "116"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "10",
+          "columna_2": "NATALIDAD (75%)",
+          "ACTUAL": "70%",
+          "1": "70%",
+          "2": "70%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "11",
+          "columna_2": "TOTAL NACIMIENTOS (9X10)",
+          "ACTUAL": "0",
+          "1": "86",
+          "2": "81"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "12",
+          "columna_2": "MORTALIDAD TERNEROS (3%)",
+          "ACTUAL": "3%",
+          "1": "3%",
+          "2": "3%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "13",
+          "columna_2": "MUERTES TERNEROS (No)(11X12)",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "14",
+          "columna_2": "TOTAL TERNEROS 0-1 AÑO (11-13)",
+          "ACTUAL": "0",
+          "1": "86",
+          "2": "81"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "15",
+          "columna_2": "MACHOS DE 0-1 AÑO",
+          "ACTUAL": "0",
+          "1": "43",
+          "2": "41"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "16",
+          "columna_2": "DESECHO MACHOS 0-1 AÑO (100%)",
+          "ACTUAL": "0%",
+          "1": "100%",
+          "2": "100%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "17",
+          "columna_2": "MACHOS DESECHO 0-1 AÑO (No)-VENTA",
+          "ACTUAL": "0",
+          "1": "43",
+          "2": "41"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "18",
+          "columna_2": "TOTAL MACHOS 0-1 AÑO (No)(15-17)",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "19",
+          "columna_2": "HEMBRAS 0-1 AÑO",
+          "ACTUAL": "5",
+          "1": "43",
+          "2": "40"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "20",
+          "columna_2": "DESECHO HEMBRAS 0-1 AÑO (0%)",
+          "ACTUAL": "0%",
+          "1": "9%",
+          "2": "10%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "21",
+          "columna_2": "HEMBRAS DESECHO 0-1 (No) VENTA",
+          "ACTUAL": "0",
+          "1": "4",
+          "2": "4"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "22",
+          "columna_2": "TOTAL HEMBRAS 0-1 AÑO (No) (19-21)",
+          "ACTUAL": "5",
+          "1": "39",
+          "2": "36"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "23",
+          "columna_2": "MACHOS 1-2 AÑOS",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "24",
+          "columna_2": "DESECHO MACHOS 1-2 AÑOS (%)",
+          "1": "100%",
+          "2": "0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "25",
+          "columna_2": "MACHOS DESECHO 1-2 AÑOS (No)- VENTA",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "26",
+          "columna_2": "COMPRA MACHOS 1-2 AÑOS",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "27",
+          "columna_2": "TOTAL MACHOS 1-2 AÑOS (23-25+26)",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "28",
+          "columna_2": "HEMBRAS 1-2 AÑOS",
+          "ACTUAL": "5",
+          "1": "5",
+          "2": "39"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "29",
+          "columna_2": "DESECHO HEMBRAS 1-2 AÑOS(%)",
+          "ACTUAL": "0%",
+          "1": "0%",
+          "2": "3%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "30",
+          "columna_2": "HEMBRAS DESECHO 1-2 AÑOS(No)VENTAS",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "1"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "31",
+          "columna_2": "TOTAL HEMBRAS 1-2 AÑOS(28-30)",
+          "ACTUAL": "5",
+          "1": "5",
+          "2": "38"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "32",
+          "columna_2": "MACHOS DE 2 A 3 AÑOS",
+          "ACTUAL": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "33\n34\n35",
+          "columna_2": "DESECHO MACHOS DE 2 A 3 AÑOS (%)"
+        },
+        {
+          "columna_2": "DESECHO MACHOS DE 2 A 3 AÑOS No venta"
+        },
+        {
+          "columna_2": "COMPRA MACHOS 2-3 AÑOS"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "36",
+          "columna_2": "TOTAL MACHOS CEBA 2-3 AÑOS (VENTA)",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "37",
+          "columna_2": "HEMBRAS DE 2-3 AÑOS",
+          "ACTUAL": "5",
+          "1": "5",
+          "2": "5"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "38",
+          "columna_2": "DESECHO HEMBRAS 2-3 AÑOS (%)",
+          "ACTUAL": "0%",
+          "1": "0%",
+          "2": "0%"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "39",
+          "columna_2": "HEMBRAS DESECHO 2-3 AÑOS (NO)VENTA",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "40",
+          "columna_2": "TOTAL HEMBRAS 2-3 AÑOS (35-37)",
+          "ACTUAL": "5",
+          "1": "5",
+          "2": "5"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "41",
+          "columna_2": "TOROS Y TORETES",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "42",
+          "columna_2": "TOROS DE DESECHO (No.)",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "43",
+          "columna_2": "COMPRA DE TOROS Y/O TORETES",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "44",
+          "columna_2": "TOTAL TOROS Y/O TORETES",
+          "ACTUAL": "0",
+          "1": "0",
+          "2": "0"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "45",
+          "columna_2": "TOTAL GANADO",
+          "ACTUAL": "145",
+          "1": "1 72",
+          "2": "1 95"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "46",
+          "columna_2": "LITROS DE LECHE DIARIOS POR VACA (15)",
+          "ACTUAL": "15",
+          "1": "15",
+          "2": "15"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "47",
+          "columna_2": "No. DÍAS POR LACTANCIA (270)",
+          "ACTUAL": "270",
+          "1": "270",
+          "2": "270"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "48",
+          "columna_2": "TOTAL LECHE PRODUCIDA EN EL AÑO",
+          "ACTUAL": "0",
+          "1": "348.300",
+          "2": "328.050"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "49",
+          "columna_2": "HECTÁREAS EN PASTO",
+          "ACTUAL": "48,2",
+          "1": "48,2",
+          "2": "48,2"
+        },
+        {
+          "PROYECCIÓN DE EXISTENCIAS": "50",
+          "columna_2": "U.G.G. /HA",
+          "ACTUAL": "2,5",
+          "1": "2,6",
+          "2": "2,8"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "table_index_on_page": 1,
+      "title_candidate": "II",
+      "header_row_detected": [
+        "II",
+        "COSTOS DE PRODUCCION Y FINANCIEROS",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "columna_11",
+        "columna_12",
+        "columna_13"
+      ],
+      "data": [
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "COSTOS DE PRODUCCIÓN",
+          "columna_4": "1",
+          "columna_5": "2",
+          "columna_6": "3",
+          "columna_7": "4",
+          "columna_8": "5"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "COSTOS DIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "A. Agrícolas y Forestal"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Insumos: semilla, fertilizantes, etc. (Pyto) PAPA",
+          "columna_4": "19.775",
+          "columna_5": "20.764",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Mecanización (labores culturales preparacion terreno)",
+          "columna_4": "1.800",
+          "columna_5": "1.890",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Mano de obra (Pyto)",
+          "columna_4": "5.310",
+          "columna_5": "5.576",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "recolección y cosecha",
+          "columna_4": "3.510",
+          "columna_5": "3.686",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "OTROS ( transporte )",
+          "columna_4": "8.050",
+          "columna_5": "8.453",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "SUB TOTAL A",
+          "columna_4": "38.445",
+          "columna_5": "40.367",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "B. Pecuario y Pesquero"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Insumos y suplementos",
+          "columna_4": "58.807",
+          "columna_5": "59.733",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Mano de obra",
+          "columna_4": "1.080",
+          "columna_5": "1.080",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Transporte",
+          "columna_4": "0",
+          "columna_5": "0",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Otros (Mant. Praderas+ arreglo de cercas)",
+          "columna_4": "12.243",
+          "columna_5": "12.243",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "SUB TOTAL B",
+          "columna_4": "72.130",
+          "columna_5": "73.056",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "C. Comercialización y servicios de apoyo"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Compra de materia prima y/o inventario"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Mano de obra"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Transporte"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Otros (imprevistos)"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "SUB TOTAL C",
+          "columna_4": "0",
+          "columna_5": "0",
+          "columna_6": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "TOTAL COSTOS DIRECTOS (A+B+C)"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "COSTOS INDIRECTOS"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Arrendamiento",
+          "columna_4": "0",
+          "columna_5": "0",
+          "columna_6": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Administración"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "Otros (imprevistos)",
+          "columna_4": "3.845",
+          "columna_5": "4.152",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "COSTOS DE PRODUCCION Y FINANCIEROS": "TOTAL COSTOS INDIRECTOS 3.845\nTOTAL COSTOS DE PRODUCCION\n(Directos+Indirectos) 114.420",
+          "columna_4": "3.845",
+          "columna_5": "4.152",
+          "columna_6": "0",
+          "columna_7": "0",
+          "columna_8": "0"
+        },
+        {
+          "columna_5": "117.575",
+          "columna_6": "0 0 0"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "table_index_on_page": 2,
+      "title_candidate": "PLAN DE AMORTIZACION",
+      "header_row_detected": [
+        "PLAN DE AMORTIZACION",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "data": [
+        {
+          "PLAN DE AMORTIZACION": "FECHA DE PAGO",
+          "1": "jun-18",
+          "2": "dic-18",
+          "3": "jun-19",
+          "4": "dic-19"
+        },
+        {
+          "PLAN DE AMORTIZACION": "VALOR DESEMBOLSO",
+          "1": "150.000"
+        },
+        {
+          "PLAN DE AMORTIZACION": "SALDO INICIAL",
+          "1": "150.000",
+          "2": "112.500",
+          "3": "75.000",
+          "4": "37.500",
+          "5": "0",
+          "6": "0",
+          "7": "0",
+          "8": "0",
+          "9": "0",
+          "10": "0"
+        },
+        {
+          "PLAN DE AMORTIZACION": "AMORTIZACION A CAPITAL",
+          "1": "37.500",
+          "2": "37.500",
+          "3": "37.500",
+          "4": "37.500",
+          "5": "0",
+          "6": "2",
+          "7": "0",
+          "8": "0",
+          "9": "0",
+          "10": "0"
+        },
+        {
+          "PLAN DE AMORTIZACION": "PAGO DE INTERESES",
+          "1": "7.500",
+          "2": "5.625",
+          "3": "3.750",
+          "4": "1.875",
+          "5": "0",
+          "6": "0",
+          "7": "0",
+          "8": "0",
+          "9": "0",
+          "10": "0"
+        },
+        {
+          "PLAN DE AMORTIZACION": "SALDO FINAL",
+          "1": "112.500",
+          "2": "75.000",
+          "3": "37.500",
+          "4": "0",
+          "5": "0",
+          "6": "0",
+          "7": "0",
+          "8": "0",
+          "9": "0",
+          "10": "0"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 1,
+      "title_candidate": "A",
+      "header_row_detected": [
+        "A",
+        "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "columna_11",
+        "columna_12",
+        "columna_13",
+        "columna_14",
+        "columna_15"
+      ],
+      "data": [
+        {
+          "A": "PERIODOS"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "Producto Tipo Producto",
+          "columna_4": "Unidad",
+          "columna_5": "Vr Unitario",
+          "columna_7": "1",
+          "columna_8": "2",
+          "columna_9": "3",
+          "columna_10": "4",
+          "columna_11": "5",
+          "columna_12": "6",
+          "columna_13": "7",
+          "columna_14": "8"
+        },
+        {
+          "columna_6": "No",
+          "columna_7": "348.300",
+          "columna_8": "328.050",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "1",
+          "columna_3": "LECHE",
+          "columna_4": "LITRO",
+          "columna_5": "0,980",
+          "columna_6": "Valor",
+          "columna_7": "341.334",
+          "columna_8": "321.489",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "columna_3": "MACHOS DE 0",
+          "columna_6": "No",
+          "columna_7": "43",
+          "columna_8": "41",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "2",
+          "columna_3": "A 1 AÑOS",
+          "columna_4": "CABEZA",
+          "columna_5": "450",
+          "columna_6": "Valor",
+          "columna_7": "19.350",
+          "columna_8": "18.450",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "columna_3": "HEMBRAS DE",
+          "columna_6": "No",
+          "columna_7": "4",
+          "columna_8": "4",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "3",
+          "columna_3": "0 A 1 AÑOS",
+          "columna_4": "CABEZA",
+          "columna_5": "450",
+          "columna_6": "Valor",
+          "columna_7": "1.800",
+          "columna_8": "1.800",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "columna_3": "BOVINOS DE 1",
+          "columna_6": "No",
+          "columna_7": "0",
+          "columna_8": "1",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "4",
+          "columna_3": "A 2 AÑOS",
+          "columna_4": "CABEZA",
+          "columna_5": "750",
+          "columna_6": "Valor",
+          "columna_7": "0",
+          "columna_8": "750",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "columna_3": "VACAS DE",
+          "columna_6": "No",
+          "columna_7": "9",
+          "columna_8": "9",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "5",
+          "columna_3": "DESECHO",
+          "columna_4": "CABEZA",
+          "columna_5": "750",
+          "columna_6": "Valor",
+          "columna_7": "6.750",
+          "columna_8": "6.750",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "columna_6": "No",
+          "columna_7": "1.200",
+          "columna_8": "1.200",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "6",
+          "columna_3": "PAPA",
+          "columna_4": "CARGA",
+          "columna_5": "85",
+          "columna_6": "Valor",
+          "columna_7": "102.000",
+          "columna_8": "102.000",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "columna_6": "No"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "7",
+          "columna_6": "Valor"
+        },
+        {
+          "ESTIMACIÓN DE INGRESOS Y/O VENTAS DE LA ACTIVIDAD": "TOTAL INGRESOS (SUMA 1+2+3+4+5)",
+          "columna_7": "471.234",
+          "columna_8": "451.239",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "table_index_on_page": 1,
+      "title_candidate": "B",
+      "header_row_detected": [
+        "B",
+        "ESTADO DE INGRESOS Y EGRESOS",
+        "columna_3",
+        "columna_4",
+        "columna_5",
+        "columna_6",
+        "columna_7",
+        "columna_8",
+        "columna_9",
+        "columna_10",
+        "columna_11",
+        "columna_12",
+        "columna_13",
+        "columna_14",
+        "columna_15"
+      ],
+      "data": [
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "INGRESOS",
+          "columna_7": "1",
+          "columna_8": "2",
+          "columna_9": "3",
+          "columna_10": "4",
+          "columna_11": "5",
+          "columna_12": "6",
+          "columna_13": "7",
+          "columna_14": "8"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Ingresos generados por actividades agropecuarias/agroindustrial",
+          "columna_7": "e4s71.234",
+          "columna_8": "451.239",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Valor del presente crédito",
+          "columna_7": "150.000"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Aportes con recursos propios al proyecto",
+          "columna_7": "37.500"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Otros ingresos",
+          "columna_7": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "TOTAL INGRESOS",
+          "columna_7": "658.734",
+          "columna_8": "451.239",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "EGRESOS",
+          "columna_7": "1",
+          "columna_8": "2",
+          "columna_9": "3",
+          "columna_10": "4",
+          "columna_11": "5",
+          "columna_12": "6",
+          "columna_13": "7",
+          "columna_14": "8"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Valor de la inversión + costos de producción",
+          "columna_7": "301.920",
+          "columna_8": "117.575",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Amortización a capital del presente crédito",
+          "columna_7": "75.000",
+          "columna_8": "75.000",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Pago de Intereses del presente crédito",
+          "columna_7": "13.125",
+          "columna_8": "9.375",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "Otros egresos incluidos otros créditos (intereses y capital)",
+          "columna_7": "25.000",
+          "columna_8": "22.000",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "TOTAL EGRESOS",
+          "columna_7": "415.045",
+          "columna_8": "223.950",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        },
+        {
+          "ESTADO DE INGRESOS Y EGRESOS": "EXCEDENTE (DEFICIT)",
+          "columna_7": "243.690",
+          "columna_8": "227.289",
+          "columna_9": "0",
+          "columna_10": "0",
+          "columna_11": "0"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "table_index_on_page": 1,
+      "title_candidate": "RELACION DE COSTOS SOSTENIMIENTO DE BOVINOS POR AÑO SEGÚN NUMERO DE CABEZAS\nBENEFICIARIO CARLOS JULIO RIVERA HERNANDEZ CEDULA 19.390.725",
+      "header_row_detected": [
+        "DESCRIPCION",
+        "columna_2",
+        "columna_3",
+        "columna_4",
+        "PRIMER AÑO",
+        "SEGUNDO AÑO",
+        "TERCER AÑO"
+      ],
+      "data": [
+        {
+          "DESCRIPCION": "BASE GANADERA CONFORMADA POR",
+          "columna_3": "BOVINOS ADULTOS > 2 AÑOS",
+          "PRIMER AÑO": "128",
+          "SEGUNDO AÑO": "121",
+          "TERCER AÑO": "0"
+        },
+        {
+          "columna_3": "BOVINOS JOVENES < 2 AÑOS",
+          "PRIMER AÑO": "44",
+          "SEGUNDO AÑO": "74",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "AREA EN HAS 48,2",
+          "columna_3": "TOTAL GANADO",
+          "PRIMER AÑO": "172",
+          "SEGUNDO AÑO": "195",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "BOVINOS ADULTOS"
+        },
+        {
+          "DESCRIPCION": "DROGAS Y VACUNAS",
+          "columna_2": "DOSIS AÑO",
+          "columna_3": "VR. UNIT.",
+          "columna_4": "VR. CABEZA AÑO",
+          "PRIMER AÑO": "CTOS 128 CAB/AÑOC",
+          "SEGUNDO AÑO": "TOS 121 CAB/AÑO",
+          "TERCER AÑO": "CCTTOOSS 2151 CCAABB//AAÑÑOO"
+        },
+        {
+          "DESCRIPCION": "TRIPLE BOVINA",
+          "columna_2": "1",
+          "columna_3": "1.400",
+          "columna_4": "1.400",
+          "PRIMER AÑO": "179.200",
+          "SEGUNDO AÑO": "169.400",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "AFTOSA",
+          "columna_2": "2",
+          "columna_3": "850",
+          "columna_4": "1.700",
+          "PRIMER AÑO": "217.600",
+          "SEGUNDO AÑO": "205.700",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "CARBON",
+          "columna_2": "1",
+          "columna_3": "1.400",
+          "columna_4": "1.400",
+          "PRIMER AÑO": "179.200",
+          "SEGUNDO AÑO": "169.400",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "VERMIFUGO",
+          "columna_2": "20",
+          "columna_3": "350",
+          "columna_4": "7.000",
+          "PRIMER AÑO": "896.000",
+          "SEGUNDO AÑO": "847.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "VITAMINAS",
+          "columna_2": "4",
+          "columna_3": "6.500",
+          "columna_4": "26.000",
+          "PRIMER AÑO": "3.328.000",
+          "SEGUNDO AÑO": "3.146.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "DESPARASITANTE EXTERNO",
+          "columna_2": "3",
+          "columna_3": "7.000",
+          "columna_4": "21.000",
+          "PRIMER AÑO": "2.688.000",
+          "SEGUNDO AÑO": "2.541.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "INSEMINACIÓN ARTIFICIAL",
+          "columna_2": "1",
+          "columna_3": "85.000",
+          "columna_4": "85.000",
+          "PRIMER AÑO": "10.880.000",
+          "SEGUNDO AÑO": "10.285.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "SUBTOTAL",
+          "columna_4": "SUBTOTAL",
+          "PRIMER AÑO": "18.368.000",
+          "SEGUNDO AÑO": "17.363.500",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "SUPLEMENTOS",
+          "columna_2": "KILOS AÑO",
+          "columna_3": "VR. KILO",
+          "columna_4": "VR. CABEZA AÑO",
+          "PRIMER AÑO": "CTOS 128 CAB/AÑOC",
+          "SEGUNDO AÑO": "TOS 121 CAB/AÑO",
+          "TERCER AÑO": "CCTTOOSS 2151 CCAABB//AAÑÑOO"
+        },
+        {
+          "DESCRIPCION": "SAL MINERALIZADA",
+          "columna_2": "50",
+          "columna_3": "1.400",
+          "columna_4": "70.000",
+          "PRIMER AÑO": "8.960.000",
+          "SEGUNDO AÑO": "8.470.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "MELAZA",
+          "columna_2": "80",
+          "columna_3": "500",
+          "columna_4": "40.000",
+          "PRIMER AÑO": "5.120.000",
+          "SEGUNDO AÑO": "4.840.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "CONCENTRADO",
+          "columna_2": "180",
+          "columna_3": "900",
+          "columna_4": "162.000",
+          "PRIMER AÑO": "20.736.000",
+          "SEGUNDO AÑO": "19.602.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "columna_4": "SUBTOTAL",
+          "PRIMER AÑO": "34.816.000",
+          "SEGUNDO AÑO": "32.912.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "SUBTOTAL",
+          "PRIMER AÑO": "53.184.000",
+          "SEGUNDO AÑO": "50.275.500",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "BOVINOS JOVENES DE 0- 2 AÑOS"
+        },
+        {
+          "DESCRIPCION": "TERNEROS MESES",
+          "columna_2": "DOSIS AÑO",
+          "columna_3": "VR. UNIT.",
+          "columna_4": "VR. CABEZA AÑO",
+          "PRIMER AÑO": "VR 44 ANIM. JOVE",
+          "SEGUNDO AÑO": "VR 74 ANIM. JOVE",
+          "TERCER AÑO": "VVRR 64 AANNIIMM.. JJOOVVEE"
+        },
+        {
+          "DESCRIPCION": "DROGAS Y VACUNAS",
+          "columna_2": "1",
+          "columna_3": "1.300",
+          "columna_4": "1.300",
+          "PRIMER AÑO": "57.200",
+          "SEGUNDO AÑO": "96.200",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "AFTOSA",
+          "columna_2": "1",
+          "columna_3": "800",
+          "columna_4": "800",
+          "PRIMER AÑO": "35.200",
+          "SEGUNDO AÑO": "59.200",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "CARBON",
+          "columna_2": "1",
+          "columna_3": "1.300",
+          "columna_4": "1.300",
+          "PRIMER AÑO": "57.200",
+          "SEGUNDO AÑO": "96.200",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "VERMIFUGO",
+          "columna_2": "8",
+          "columna_3": "450",
+          "columna_4": "3.600",
+          "PRIMER AÑO": "158.400",
+          "SEGUNDO AÑO": "266.400",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "VITAMINAS",
+          "columna_2": "2",
+          "columna_3": "6.500",
+          "columna_4": "13.000",
+          "PRIMER AÑO": "572.000",
+          "SEGUNDO AÑO": "962.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "DESPARASITANTE EXTERNO",
+          "columna_2": "2",
+          "columna_3": "4.500",
+          "columna_4": "9.000",
+          "PRIMER AÑO": "396.000",
+          "SEGUNDO AÑO": "666.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "columna_4": "SUBTOTAL",
+          "PRIMER AÑO": "1.276.000",
+          "SEGUNDO AÑO": "2.146.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "SUPLEMENTOS",
+          "columna_2": "KILOS ( 9 MESES",
+          "columna_3": ") VR. KILO",
+          "columna_4": "VR. CABEZA AÑO",
+          "PRIMER AÑO": "VR 44 ANIM. JOVE",
+          "SEGUNDO AÑO": "VR 74 ANIM. JOVE",
+          "TERCER AÑO": "VVRR 64 AANNIIMM.. JJOOVVEE"
+        },
+        {
+          "DESCRIPCION": "SAL MINERALIZADA",
+          "columna_2": "12",
+          "columna_3": "1.400",
+          "columna_4": "16.800",
+          "PRIMER AÑO": "739.200",
+          "SEGUNDO AÑO": "1.243.200",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "MELAZA",
+          "columna_2": "20",
+          "columna_3": "500",
+          "columna_4": "10.000",
+          "PRIMER AÑO": "440.000",
+          "SEGUNDO AÑO": "740.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "CONCENTRADO",
+          "columna_2": "80",
+          "columna_3": "900",
+          "columna_4": "72.000",
+          "PRIMER AÑO": "3.168.000",
+          "SEGUNDO AÑO": "5.328.000",
+          "TERCER AÑO": "0"
+        },
+        {
+          "columna_4": "SUBTOTAL",
+          "PRIMER AÑO": "4.347.200",
+          "SEGUNDO AÑO": "7.311.200",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "SUBTOTAL",
+          "PRIMER AÑO": "5.623.200",
+          "SEGUNDO AÑO": "9.457.200",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "MANTENIMIENTO PRADERAS",
+          "columna_2": "UNIDAD",
+          "columna_3": "CANTIDAD",
+          "columna_4": "VR. UNIT.",
+          "PRIMER AÑO": "VR. Ha AÑO",
+          "SEGUNDO AÑO": "VR 48,2 HAS AÑO"
+        },
+        {
+          "DESCRIPCION": "UREA",
+          "columna_2": "BULTOS",
+          "columna_3": "3",
+          "columna_4": "52.000",
+          "PRIMER AÑO": "156.000",
+          "SEGUNDO AÑO": "7.519.200"
+        },
+        {
+          "DESCRIPCION": "SAM",
+          "columna_2": "BULTOS",
+          "columna_3": "1",
+          "columna_4": "38.000",
+          "PRIMER AÑO": "38.000",
+          "SEGUNDO AÑO": "1.831.600"
+        },
+        {
+          "DESCRIPCION": "APERTURA DE DRENAJES Y ARREGLO DE",
+          "columna_2": "CJOERRCNAASLE S",
+          "columna_3": "4",
+          "columna_4": "15.000",
+          "PRIMER AÑO": "60.000",
+          "SEGUNDO AÑO": "2.892.000"
+        },
+        {
+          "DESCRIPCION": "SUBTOTAL MANTENIMIENTO PRADERAS",
+          "columna_4": "254.000",
+          "SEGUNDO AÑO": "12.242.800"
+        },
+        {
+          "DESCRIPCION": "TOTAL COSTOS INSUMOS Y SUPLEMENTOS",
+          "PRIMER AÑO": "58.807.200",
+          "SEGUNDO AÑO": "59.732.700",
+          "TERCER AÑO": "0"
+        },
+        {
+          "DESCRIPCION": "MANO DE OBRA",
+          "PRIMER AÑO": "1.080.000",
+          "SEGUNDO AÑO": "1.080.000",
+          "TERCER AÑO": "1.080.000"
+        },
+        {
+          "DESCRIPCION": "TOTAL COSTOS PRADERAS",
+          "PRIMER AÑO": "12.242.800",
+          "SEGUNDO AÑO": "12.242.800",
+          "TERCER AÑO": "12.242.800"
+        },
+        {
+          "DESCRIPCION": "COSTOS TOTALES",
+          "PRIMER AÑO": "72.130.000",
+          "SEGUNDO AÑO": "73.055.500",
+          "TERCER AÑO": "13.322.800"
+        },
+        {
+          "DESCRIPCION": "BOVINOS ADULTOS > 2 AÑOS = SUMATORIA RENGLONES (9+36+40+44) DEL ANEXO 2 GUIA SOPORTE"
+        },
+        {
+          "DESCRIPCION": "BOVINOS JOVENES < 2 AÑOS = SUMATORIA RENGLONES (18+22+27+31) DEL ANEXO 2 GUIA SOPORTE"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "table_index_on_page": 1,
+      "title_candidate": "COSTO DE PRODUCCION DE PAPA POR HECTÁREA",
+      "header_row_detected": [
+        "CONCEPTO",
+        "UNIDAD",
+        "CANTIDAD",
+        "V/r.UNITARIO",
+        "V/r.TOTAL"
+      ],
+      "data": [
+        {
+          "CONCEPTO": "COSTOS DIRECTOS"
+        },
+        {
+          "CONCEPTO": "MECANIZACION"
+        },
+        {
+          "CONCEPTO": "Arada",
+          "UNIDAD": "H.M",
+          "CANTIDAD": "5",
+          "V/r.UNITARIO": "30.000",
+          "V/r.TOTAL": "150.000"
+        },
+        {
+          "CONCEPTO": "Rastrillada",
+          "UNIDAD": "H.M",
+          "CANTIDAD": "3",
+          "V/r.UNITARIO": "30.000",
+          "V/r.TOTAL": "90.000"
+        },
+        {
+          "CONCEPTO": "Retovetiada",
+          "UNIDAD": "H.M",
+          "CANTIDAD": "3",
+          "V/r.UNITARIO": "30.000",
+          "V/r.TOTAL": "90.000"
+        },
+        {
+          "CONCEPTO": "Surcada",
+          "UNIDAD": "H.M",
+          "CANTIDAD": "1",
+          "V/r.UNITARIO": "30.000",
+          "V/r.TOTAL": "30.000"
+        },
+        {
+          "CONCEPTO": "SUBTOTAL MECANIZACION",
+          "V/r.TOTAL": "360.000"
+        },
+        {
+          "CONCEPTO": "MANO DE OBRA"
+        },
+        {
+          "CONCEPTO": "Siembra",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "6",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "108.000"
+        },
+        {
+          "CONCEPTO": "Correctivos y Fertilización",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "8",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "144.000"
+        },
+        {
+          "CONCEPTO": "Control de Plagas",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "10",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "180.000"
+        },
+        {
+          "CONCEPTO": "Control de Malezas (desyerba aporque)",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "25",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "450.000"
+        },
+        {
+          "CONCEPTO": "Control de Enfermedades",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "10",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "180.000"
+        },
+        {
+          "CONCEPTO": "SUBTOTAL MANO DE OBRA",
+          "V/r.TOTAL": "1.062.000"
+        },
+        {
+          "CONCEPTO": "RECOLECCION Y COSECHA"
+        },
+        {
+          "CONCEPTO": "Recoleccion (cosecha)",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "28",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "504.000"
+        },
+        {
+          "CONCEPTO": "Selección y empaque",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "10",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "180.000"
+        },
+        {
+          "CONCEPTO": "Desinfección semilla",
+          "UNIDAD": "JORNAL",
+          "CANTIDAD": "1",
+          "V/r.UNITARIO": "18.000",
+          "V/r.TOTAL": "18.000"
+        },
+        {
+          "CONCEPTO": "SUBTOTAL RECOLECCION Y COSECHA",
+          "V/r.TOTAL": "702.000"
+        },
+        {
+          "CONCEPTO": "INSUMOS"
+        },
+        {
+          "CONCEPTO": "Análisis de Suelos",
+          "UNIDAD": "U",
+          "CANTIDAD": "1",
+          "V/r.UNITARIO": "65.000",
+          "V/r.TOTAL": "65.000"
+        },
+        {
+          "CONCEPTO": "Semilla",
+          "UNIDAD": "CARGA",
+          "CANTIDAD": "10",
+          "V/r.UNITARIO": "35.000",
+          "V/r.TOTAL": "350.000"
+        },
+        {
+          "CONCEPTO": "Fertilizantes"
+        },
+        {
+          "CONCEPTO": "Correcitivos (calfos)",
+          "UNIDAD": "BULTO",
+          "CANTIDAD": "40",
+          "V/r.UNITARIO": "7.500",
+          "V/r.TOTAL": "300.000"
+        },
+        {
+          "CONCEPTO": "Abono",
+          "UNIDAD": "BULTO",
+          "CANTIDAD": "25",
+          "V/r.UNITARIO": "68.000",
+          "V/r.TOTAL": "1.700.000"
+        },
+        {
+          "CONCEPTO": "Insecticidas",
+          "UNIDAD": "APLIC.",
+          "CANTIDAD": "8",
+          "V/r.UNITARIO": "35.000",
+          "V/r.TOTAL": "280.000"
+        },
+        {
+          "CONCEPTO": "Fungicidas"
+        },
+        {
+          "CONCEPTO": "Preventivos",
+          "UNIDAD": "APLIC.",
+          "CANTIDAD": "4",
+          "V/r.UNITARIO": "85.000",
+          "V/r.TOTAL": "340.000"
+        },
+        {
+          "CONCEPTO": "Sistemáticos",
+          "UNIDAD": "APLIC.",
+          "CANTIDAD": "4",
+          "V/r.UNITARIO": "230.000",
+          "V/r.TOTAL": "920.000"
+        },
+        {
+          "CONCEPTO": "SUBTOTAL INSUMOS Y SUPLEMENTOS",
+          "V/r.TOTAL": "3.955.000"
+        },
+        {
+          "CONCEPTO": "OTROS"
+        },
+        {
+          "CONCEPTO": "Empaque",
+          "UNIDAD": "CARGA",
+          "CANTIDAD": "230",
+          "V/r.UNITARIO": "3.500",
+          "V/r.TOTAL": "805.000"
+        },
+        {
+          "CONCEPTO": "Transporte",
+          "UNIDAD": "CARGA",
+          "CANTIDAD": "230",
+          "V/r.UNITARIO": "3.500",
+          "V/r.TOTAL": "805.000"
+        },
+        {
+          "CONCEPTO": "SUBTOTAL OTROS",
+          "V/r.TOTAL": "1.610.000"
+        },
+        {
+          "CONCEPTO": "TOTAL COSTOS DIRECTOS",
+          "V/r.TOTAL": "7.689.000"
+        },
+        {
+          "CONCEPTO": "COSTOS INDIRECTOS"
+        },
+        {
+          "CONCEPTO": "Administrativos el 5% costos Directos",
+          "V/r.TOTAL": "384.450"
+        },
+        {
+          "CONCEPTO": "Imprevistos 5% Costos Directos",
+          "V/r.TOTAL": "384.450"
+        },
+        {
+          "CONCEPTO": "TOTAL COSTOS INDIRECTOS",
+          "V/r.TOTAL": "768.900"
+        },
+        {
+          "CONCEPTO": "COSTOS TOTALES",
+          "V/r.TOTAL": "8.457.900"
+        },
+        {
+          "CONCEPTO": "RESUMEN"
+        },
+        {
+          "CONCEPTO": "INSUMOS: SEMILLAS, FERTILIZANTES ETC",
+          "V/r.TOTAL": "3.955.000"
+        },
+        {
+          "CONCEPTO": "MECANIZACION (LABORES CULTURALES PARA PREPARAR EL TERRENO)",
+          "V/r.TOTAL": "360.000"
+        },
+        {
+          "CONCEPTO": "MANO DE OBRA",
+          "V/r.TOTAL": "1.062.000"
+        },
+        {
+          "CONCEPTO": "RECOLECCION Y COSECHA (MANO DE OBRA)",
+          "V/r.TOTAL": "702.000"
+        },
+        {
+          "CONCEPTO": "OTROS (RIEGO, ENTRE OTROS)",
+          "V/r.TOTAL": "1.610.000"
+        },
+        {
+          "CONCEPTO": "COSTOS INDIRECTOS",
+          "V/r.TOTAL": "768.900"
+        },
+        {
+          "CONCEPTO": "GRAN TOTAL",
+          "V/r.TOTAL": "8.457.900"
+        },
+        {
+          "CONCEPTO": "SE ESTIMA UNA PRODUCCION PROMEDIO POR HECTAREA DE 250 GARCAS A UN COSTO DE VENTA DE\n$85,000,oo POR CARGA PARA UN TOTAL DE INGRESOS POR HECTAREA DE $20,400,000,oo"
+        }
+      ]
+    }
+  ]
+}
